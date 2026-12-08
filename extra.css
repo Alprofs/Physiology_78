@@ -116,8 +116,15 @@
 .terms-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 14px;
+    font-size: 13.5px;
+    table-layout: fixed;
 }
+
+.terms-table thead th:first-child,
+.terms-table td:first-child { width: 52%; }
+
+.terms-table thead th:last-child,
+.terms-table td:last-child { width: 48%; }
 
 .terms-table thead th {
     position: sticky;
@@ -125,18 +132,18 @@
     z-index: 2;
     background: var(--duo-blue);
     color: #FFFFFF;
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 800;
     text-align: start;
-    padding: 12px 14px;
+    padding: 11px 12px;
     white-space: nowrap;
 }
 
 .terms-table td {
-    padding: 11px 14px;
+    padding: 10px 12px;
     border-bottom: 1px solid #EFEFEF;
     vertical-align: top;
-    white-space: nowrap;
+    white-space: normal;
     line-height: 1.5;
 }
 
