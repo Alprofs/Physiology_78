@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Physiology 7 &amp; 8 — Terms, Questions, Parts</title>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extra.css">
+</head>
+
+<body>
+    <div id="app-container">
+
+        <!-- Home -->
+        <div id="home-screen" class="screen active">
+            <header class="top-nav-bar">
+                <span class="sheet-pill" id="home-pill">Physiology — quiz prep</span>
+                <h1 class="brand-title" id="brand-title">Physiology 7 &amp; 8</h1>
+                <p class="brand-subtitle" id="brand-sub">Terms first, then questions on the terms, then the lecture part by part</p>
+            </header>
+            <main class="modes-grid" id="home-grid"></main>
+            <footer id="home-footer">
+                <p class="created-by">This website was created by</p>
+                <div class="author-wrapper">
+                    <span class="author-name">𝓐𝓱𝓶𝓮𝓭 𝓜𝓸𝓼𝓽𝓪𝓯𝓪</span>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Lecture -->
+        <div id="lecture-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" id="back-btn" title="Back">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <h2 class="gallery-title" id="lec-title">Lecture</h2>
+            </header>
+            <nav class="stage-nav" id="stage-nav"></nav>
+            <div class="gallery-body lecture-body" id="lecture-body"></div>
+        </div>
+    </div>
+
+    <button type="button" id="lang-fab" aria-label="Switch Language">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg>
+        <span id="lang-fab-label">AR</span>
+    </button>
+
+    <script>
+        let allLectures = [];
+    </script>
+    <script src="data_lec7.js"></script>
+    <script src="data_lec8.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
