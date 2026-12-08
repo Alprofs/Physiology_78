@@ -898,7 +898,8 @@ allLectures.push({
    "hint": {
     "en": "Two aims: deliver O2, remove CO2.",
     "ar": "هدفان: توصيل O2 والتخلص من CO2."
-   }
+   },
+   "part": 0
   },
   {
    "q": {
@@ -923,7 +924,8 @@ allLectures.push({
    "hint": {
     "en": "External respiration is between atmosphere and lung.",
     "ar": "الخارجي بين الجو والرئة."
-   }
+   },
+   "part": 0
   },
   {
    "q": {
@@ -948,7 +950,8 @@ allLectures.push({
    "hint": {
     "en": "Gas exchange occurs in the respiratory zone.",
     "ar": "التبادل في منطقة التبادل."
-   }
+   },
+   "part": 1
   },
   {
    "q": {
@@ -973,7 +976,8 @@ allLectures.push({
    "hint": {
     "en": "Respiratory zone.",
     "ar": "منطقة التبادل."
-   }
+   },
+   "part": 1
   },
   {
    "q": {
@@ -998,7 +1002,8 @@ allLectures.push({
    "hint": {
     "en": "It is the first step of respiration.",
     "ar": "هي الخطوة الأولى للتنفس."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1023,7 +1028,8 @@ allLectures.push({
    "hint": {
     "en": "Normal resting rate.",
     "ar": "المعدل الطبيعي في الراحة."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1048,7 +1054,8 @@ allLectures.push({
    "hint": {
     "en": "P = 1/V.",
     "ar": "P = 1/V."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1073,7 +1080,8 @@ allLectures.push({
    "hint": {
     "en": "The anatomical dead space is about 150 ml.",
     "ar": "الحيز الميت نحو 150 مل."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1098,7 +1106,8 @@ allLectures.push({
    "hint": {
     "en": "About 150 ml; no gas exchange.",
     "ar": "نحو 150 مل؛ لا تبادل غازات."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1123,7 +1132,8 @@ allLectures.push({
    "hint": {
     "en": "It requires skeletal muscle contraction.",
     "ar": "يحتاج انقباض عضلات هيكلية."
-   }
+   },
+   "part": 3
   },
   {
    "q": {
@@ -1148,7 +1158,8 @@ allLectures.push({
    "hint": {
     "en": "Contraction increases chest volume.",
     "ar": "انقباضها يزيد حجم الصدر."
-   }
+   },
+   "part": 3
   },
   {
    "q": {
@@ -1173,7 +1184,8 @@ allLectures.push({
    "hint": {
     "en": "Forced expiration is active.",
     "ar": "الزفير القسري هو النشط."
-   }
+   },
+   "part": 3
   },
   {
    "q": {
@@ -1198,7 +1210,8 @@ allLectures.push({
    "hint": {
     "en": "It is -5 at the beginning of inspiration.",
     "ar": "وهو -5 في بداية الشهيق."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1223,7 +1236,8 @@ allLectures.push({
    "hint": {
     "en": "It is lower than atmospheric so air enters.",
     "ar": "أقل من الجوي فيدخل الهواء."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1248,7 +1262,8 @@ allLectures.push({
    "hint": {
     "en": "Higher than atmospheric, so air leaves.",
     "ar": "أعلى من الجوي فيخرج الهواء."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1273,7 +1288,8 @@ allLectures.push({
    "hint": {
     "en": "Equal to atmospheric.",
     "ar": "يساوي الجوي."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1298,7 +1314,8 @@ allLectures.push({
    "hint": {
     "en": "It also keeps the dome shape of the diaphragm.",
     "ar": "ويحافظ على شكل القبة للحجاب."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1323,7 +1340,8 @@ allLectures.push({
    "hint": {
     "en": "At rest it equals the pleural pressure.",
     "ar": "في الراحة يساوي ضغط الجنب."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1348,7 +1366,8 @@ allLectures.push({
    "hint": {
     "en": "Complex of phospholipid, apoprotein and Ca2+.",
     "ar": "مركب من فوسفوليبيد وأبوبروتين وكالسيوم."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1373,7 +1392,8 @@ allLectures.push({
    "hint": {
     "en": "It lowers surface tension.",
     "ar": "يقلل التوتر السطحي."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1398,7 +1418,8 @@ allLectures.push({
    "hint": {
     "en": "Also called hyaline membrane disease.",
     "ar": "ويسمى Hyaline membrane disease."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1423,7 +1444,8 @@ allLectures.push({
    "hint": {
     "en": "Made of I neurons; generates the basic rhythm.",
     "ar": "من خلايا I؛ تولد الإيقاع الأساسي."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1448,7 +1470,8 @@ allLectures.push({
    "hint": {
     "en": "It has no role in quiet respiration.",
     "ar": "لا دور لها في التنفس الهادئ."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1473,7 +1496,8 @@ allLectures.push({
    "hint": {
     "en": "It controls the switch-off point of inspiration.",
     "ar": "يتحكم في نقطة إيقاف الشهيق."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1498,7 +1522,8 @@ allLectures.push({
    "hint": {
     "en": "Located in the lower third of the pons.",
     "ar": "في الثلث السفلي من الجسر."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1523,7 +1548,8 @@ allLectures.push({
    "hint": {
     "en": "CO2 crosses the blood brain barrier and forms H+.",
     "ar": "CO2 يعبر الحاجز ويكوّن H+."
-   }
+   },
+   "part": 7
   },
   {
    "q": {
@@ -1548,7 +1574,8 @@ allLectures.push({
    "hint": {
     "en": "Central ones are in the medulla.",
     "ar": "المركزية في النخاع."
-   }
+   },
+   "part": 7
   },
   {
    "q": {
@@ -1573,7 +1600,8 @@ allLectures.push({
    "hint": {
     "en": "Hypoxemia.",
     "ar": "Hypoxemia."
-   }
+   },
+   "part": 7
   },
   {
    "q": {
@@ -1598,7 +1626,8 @@ allLectures.push({
    "hint": {
     "en": "O2 lack in the blood is hypoxemia.",
     "ar": "نقص O2 في الدم هو hypoxemia."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1623,7 +1652,8 @@ allLectures.push({
    "hint": {
     "en": "Not enough O2 gets into the alveoli.",
     "ar": "لا يصل O2 كافي للحويصلات."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1648,7 +1678,8 @@ allLectures.push({
    "hint": {
     "en": "Abnormal hemoglobin cannot carry O2.",
     "ar": "الهيموجلوبين لا يحمل O2."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1673,7 +1704,8 @@ allLectures.push({
    "hint": {
     "en": "Not enough blood flow to tissues.",
     "ar": "تدفق الدم للأنسجة غير كاف."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1698,7 +1730,8 @@ allLectures.push({
    "hint": {
     "en": "It inhibits cytochrome oxidase.",
     "ar": "يثبط cytochrome oxidase."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1723,7 +1756,8 @@ allLectures.push({
    "hint": {
     "en": "Caused by nitrates or chlorates.",
     "ar": "بسبب النيترات أو الكلورات."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1748,7 +1782,8 @@ allLectures.push({
    "hint": {
     "en": "It can be central or peripheral.",
     "ar": "قد تكون مركزية أو طرفية."
-   }
+   },
+   "part": 9
   }
  ],
  "essay": [

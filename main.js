@@ -12,6 +12,13 @@ let currentIndex = 0;
 let currentRound = 1;
 let quizSource = [];
 
+// Gated explanation path state
+let currentPathLec = null;
+let currentPartIndex = -1;
+let gatedMode = false;
+let gatedPart = -1;
+let gatedQuizActive = false;
+
 const uiStrings = {
     ar: {
         pill: "مراجعة الفيسيولوجي",
@@ -47,7 +54,26 @@ const uiStrings = {
         winMsgPerfect: "كل الإجابات صح 100%! 🏆",
         winMsgWritten: "راجعت كل الأسئلة المقالية في الوحدة! 🏆",
         backToMenu: "القائمة الرئيسية",
-        noQuestions: "لا توجد أسئلة متاحة لهذه الوحدة بعد."
+        noQuestions: "لا توجد أسئلة متاحة لهذه الوحدة بعد.",
+        pathTitle: "مسار الشرح",
+        pathProgressPrefix: "خلصت",
+        pathProgressMid: "من",
+        startPartBtn: "ابدأ أسئلة الجزء",
+        lockedHint: "خلص الجزء اللي قبله الأول",
+        doneBadge: "خلصت",
+        partLabelPrefix: "الجزء",
+        partLabelMid: "من",
+        reviewPart: "راجع الجزء",
+        retryQuestions: "أعد الأسئلة",
+        nextPart: "الجزء التالي",
+        backToPath: "رجوع للمسار",
+        passTitle: "تمام! الجزء خلص 🎉",
+        passMsg: "كل الإجابات صح. الجزء اللي بعده اتفتح.",
+        passMsgLast: "ده آخر جزء في المحاضرة. خلصت الشرح كله 🏆",
+        failTitle: "لسه محتاج تراجع",
+        failMsgPrefix: "غلطت في",
+        failMsgMid: "من",
+        failMsgSuffix: "راجع الجزء ده تاني، وبعدها أعد الأسئلة."
     },
     en: {
         pill: "Physiology Practice",
@@ -83,7 +109,26 @@ const uiStrings = {
         winMsgPerfect: "All questions completed with 100% accuracy! 🏆",
         winMsgWritten: "You've reviewed all written questions in this unit! 🏆",
         backToMenu: "Back to Menu",
-        noQuestions: "No questions available for this unit yet."
+        noQuestions: "No questions available for this unit yet.",
+        pathTitle: "Explanation path",
+        pathProgressPrefix: "Cleared",
+        pathProgressMid: "of",
+        startPartBtn: "Start this part's questions",
+        lockedHint: "Clear the part before it first",
+        doneBadge: "Cleared",
+        partLabelPrefix: "Part",
+        partLabelMid: "of",
+        reviewPart: "Review the part",
+        retryQuestions: "Retry the questions",
+        nextPart: "Next part",
+        backToPath: "Back to the path",
+        passTitle: "Part cleared! 🎉",
+        passMsg: "Every answer was right. The next part is unlocked.",
+        passMsgLast: "That was the last part. You finished the whole explanation 🏆",
+        failTitle: "Another pass needed",
+        failMsgPrefix: "You missed",
+        failMsgMid: "of",
+        failMsgSuffix: "Go over this part again, then retry the questions."
     }
 };
 
@@ -128,6 +173,8 @@ function toggleLanguage() {
         renderEssay();
     } else if (activeId === 'revision-screen') {
         renderRevision();
+    } else if (activeId === 'part-screen') {
+        renderPart();
     } else if (activeId === 'quiz-screen') {
         updateSolvingUI();
         loadQuestion();
@@ -150,8 +197,12 @@ function navigateToScreen(screenId, pushHistory = true) {
 
 window.addEventListener('popstate', (event) => {
     const screen = event.state && event.state.screen;
-    if (screen === 'revision-screen' && currentEssayLec) {
+    if (screen === 'revision-screen' && currentPathLec) {
         navigateToScreen('revision-screen', false);
+        renderRevision();
+    } else if (screen === 'part-screen' && currentPathLec) {
+        navigateToScreen('part-screen', false);
+        renderPart();
     } else if (screen === 'quiz-screen' && currentLecData) {
         navigateToScreen('quiz-screen', false);
     } else if (screen === 'terms-screen' && currentLecData) {
@@ -246,7 +297,11 @@ function renderMenu() {
     const grid = document.getElementById('menu-grid');
     grid.innerHTML = '';
     grid.appendChild(createModeCard(S.termsBtn, `${currentLecData.terms.length} ${S.termsUnit}`, TERMS_ICON, 'duo-card-blue', `openTerms('${currentLecData.id}')`));
-    grid.appendChild(createModeCard(S.revBtn, `${currentLecData.revision.length} ${S.partsUnit}`, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
+    const pathState = loadPath(currentLecData.id);
+    const revSub = pathState.passed.length
+        ? `${S.pathProgressPrefix} ${pathState.passed.length} ${S.pathProgressMid} ${currentLecData.revision.length}`
+        : `${currentLecData.revision.length} ${S.partsUnit}`;
+    grid.appendChild(createModeCard(S.revBtn, revSub, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
     grid.appendChild(createModeCard(S.solveBtn, `${currentLecData.quiz.length} ${S.qUnit}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
 }
 
@@ -291,25 +346,18 @@ function filterTerms() {
 // Revision screen (mind-map cards + essay model answers at the bottom)
 // ==========================================================================
 function openRevision(lecId, pushHistory = true) {
-    currentEssayLec = allLectures.find(l => l.id === lecId);
-    if (!currentEssayLec) return;
+    currentPathLec = allLectures.find(l => l.id === lecId);
+    if (!currentPathLec) return;
+    currentEssayLec = currentPathLec;
     navigateToScreen('revision-screen', pushHistory);
     renderRevision();
 }
 
-function renderRevision() {
-    if (!currentEssayLec) return;
-    document.getElementById('rev-title').innerText = `${uiStrings[currentLang].revTitle} - ${currentEssayLec.title[currentLang]}`;
-    const board = document.getElementById('revision-board');
-    board.innerHTML = '';
+// Renders the branches of one part (info / image / flip / compare / steps / tree)
+function partBranchesHTML(node, primaryColor) {
+    let branchesHTML = '';
 
-    const colors = ['#1CB0F6', '#58CC02', '#FF9600', '#CE82FF', '#FF4B4B'];
-
-    currentEssayLec.revision.forEach((node, index) => {
-        const primaryColor = colors[index % colors.length];
-        let branchesHTML = '';
-
-        node.branches.forEach((b) => {
+    node.branches.forEach((b) => {
             if (b.type === 'info') {
                 branchesHTML += `
                     <div class="rev-info-box" style="border-inline-start: 5px solid ${primaryColor};">
@@ -365,13 +413,119 @@ function renderRevision() {
             }
         });
 
-        board.innerHTML += `
-            <div class="rev-section-card" style="border-color: ${primaryColor}; box-shadow: 0 4px 0 ${primaryColor};">
-                <div class="rev-section-title" style="background: ${primaryColor};">${node.title[currentLang]}</div>
-                <div class="rev-section-body">${branchesHTML}</div>
-            </div>`;
+    return branchesHTML;
+}
+
+// ---- Gated path: storage + helpers ----
+function pathKey(lecId) { return 'phys78_path_' + lecId; }
+
+function loadPath(lecId) {
+    try {
+        const raw = localStorage.getItem(pathKey(lecId));
+        if (raw) {
+            const obj = JSON.parse(raw);
+            if (obj && Array.isArray(obj.passed)) return obj;
+        }
+    } catch (e) { }
+    return { passed: [] };
+}
+
+function savePath(lecId, state) {
+    try { localStorage.setItem(pathKey(lecId), JSON.stringify(state)); } catch (e) { }
+}
+
+function pathUnlockedCount(lec, state) {
+    let n = 0;
+    while (n < lec.revision.length && state.passed.indexOf(n) !== -1) n++;
+    return Math.min(lec.revision.length, n + 1);
+}
+
+function partQuestions(lec, idx) {
+    return lec.quiz.filter(q => q.part === idx);
+}
+
+// The Explanation screen is now the path: one card per part, locked until earned
+function renderRevision() {
+    const lec = currentPathLec;
+    if (!lec) return;
+    const S = uiStrings[currentLang];
+    document.getElementById('rev-title').innerText = `${S.pathTitle} - ${lec.title[currentLang]}`;
+    const board = document.getElementById('revision-board');
+    const state = loadPath(lec.id);
+    const total = lec.revision.length;
+    const done = state.passed.length;
+    const unlocked = pathUnlockedCount(lec, state);
+    const pct = total ? Math.round((done / total) * 100) : 0;
+
+    let html = `
+        <div class="path-progress-card">
+            <div class="path-progress-top">
+                <span>${S.pathProgressPrefix} ${done} ${S.pathProgressMid} ${total}</span>
+                <span class="path-progress-pct">${pct}%</span>
+            </div>
+            <div class="path-bar-outer"><div class="path-bar-inner" style="width: ${pct}%"></div></div>
+        </div>`;
+
+    lec.revision.forEach((node, idx) => {
+        const qn = partQuestions(lec, idx).length;
+        const isDone = state.passed.indexOf(idx) !== -1;
+        const isOpen = idx < unlocked;
+        const color = isDone ? '#58CC02' : (isOpen ? '#1CB0F6' : '#CFCFCF');
+        const cls = isDone ? 'path-card done' : (isOpen ? 'path-card open' : 'path-card locked');
+        const icon = isDone ? '\u2713' : (isOpen ? '\u25B6' : '\uD83D\uDD12');
+        const sub = isDone ? `${S.doneBadge} \u00b7 ${qn} ${S.qUnit}`
+            : (isOpen ? `${qn} ${S.qUnit}` : S.lockedHint);
+        html += `
+            <button type="button" class="${cls}" style="--pc: ${color};" ${isOpen ? `onclick="openPart(${idx})"` : 'disabled'}>
+                <span class="path-num" style="background: ${color};">${icon}</span>
+                <span class="path-text">
+                    <span class="path-title">${node.title[currentLang]}</span>
+                    <span class="path-sub">${S.partLabelPrefix} ${idx + 1} \u00b7 ${sub}</span>
+                </span>
+                ${isOpen ? '<span class="path-arrow">\u203a</span>' : ''}
+            </button>`;
     });
 
+    board.innerHTML = html;
+    const openCard = board.querySelector('.path-card.open');
+    if (openCard) openCard.scrollIntoView({ block: 'center' });
+}
+
+function openPart(idx, pushHistory = true) {
+    const lec = currentPathLec;
+    if (!lec) return;
+    const state = loadPath(lec.id);
+    if (idx >= pathUnlockedCount(lec, state)) return;
+    currentPartIndex = idx;
+    navigateToScreen('part-screen', pushHistory);
+    renderPart();
+}
+
+function renderPart() {
+    const lec = currentPathLec;
+    if (!lec || currentPartIndex < 0) return;
+    const S = uiStrings[currentLang];
+    const node = lec.revision[currentPartIndex];
+    const colors = ['#1CB0F6', '#58CC02', '#FF9600', '#CE82FF', '#FF4B4B'];
+    const color = colors[currentPartIndex % colors.length];
+    document.getElementById('part-title').innerText = `${S.partLabelPrefix} ${currentPartIndex + 1} ${S.partLabelMid} ${lec.revision.length}`;
+    document.getElementById('part-board').innerHTML = `
+        <div class="rev-section-card" style="border-color: ${color}; box-shadow: 0 4px 0 ${color};">
+            <div class="rev-section-title" style="background: ${color};">${node.title[currentLang]}</div>
+            <div class="rev-section-body">${partBranchesHTML(node, color)}</div>
+        </div>`;
+    const qn = partQuestions(lec, currentPartIndex).length;
+    document.getElementById('part-start-btn').innerText = `${S.startPartBtn} (${qn} ${S.qUnit})`;
+}
+
+function startPartQuizGated() {
+    const lec = currentPathLec;
+    if (!lec) return;
+    const qs = partQuestions(lec, currentPartIndex);
+    if (!qs.length) { alert(uiStrings[currentLang].noQuestions); return; }
+    gatedPart = currentPartIndex;
+    gatedQuizActive = true;
+    runQuiz(qs, true, true);
 }
 
 // ==========================================================================
@@ -407,11 +561,12 @@ function startPartQuiz(lecId, pushHistory = true) {
     runQuiz(currentLecData.quiz, pushHistory);
 }
 
-function runQuiz(questions, pushHistory = true) {
+function runQuiz(questions, pushHistory = true, gated = false) {
     if (!questions || questions.length === 0) {
         alert(uiStrings[currentLang].noQuestions);
         return;
     }
+    gatedMode = gated;
     quizSource = questions;
     currentRound = 1;
     activeQuestionSet = shuffleArray(quizSource);
@@ -470,7 +625,9 @@ function startMcqRound() {
 
 function updateSolvingUI() {
     const S = uiStrings[currentLang];
-    document.getElementById('round-info').innerText = `${S.round} ${currentRound}`;
+    document.getElementById('round-info').innerText = gatedMode
+        ? `${S.partLabelPrefix} ${gatedPart + 1} ${S.partLabelMid} ${currentPathLec ? currentPathLec.revision.length : ''}`
+        : `${S.round} ${currentRound}`;
     document.getElementById('prev-label').innerText = S.prev;
     document.getElementById('hint-title').innerText = S.keyFact;
 }
@@ -566,12 +723,9 @@ function goNext() {
 }
 
 function evaluateRoundEnd() {
-    const S = uiStrings[currentLang];
-    const winTitle = document.getElementById('win-title');
-    const winMsg = document.getElementById('win-msg');
-    const winOverlay = document.getElementById('win-overlay');
-    document.getElementById('win-home-btn').innerText = S.backToMenu;
+    if (gatedMode) { evaluateGatedEnd(); return; }
 
+    const S = uiStrings[currentLang];
     let failedQuestions = currentRoundQuestions.filter(q => q.userAnswerIndex !== null && q.userAnswerIndex !== q.correct);
 
     if (failedQuestions.length > 0) {
@@ -580,11 +734,102 @@ function evaluateRoundEnd() {
         document.getElementById('round-info').innerText = `${S.round} ${currentRound} (${S.retesting} ${failedQuestions.length})`;
         loadQuestion();
     } else {
-        winTitle.innerText = S.winTitle;
-        winMsg.innerText = S.winMsgPerfect;
-        winOverlay.style.display = 'flex';
-        confettiEffect();
+        showWin(S.winTitle, S.winMsgPerfect, [
+            { label: S.backToMenu, primary: true, fn: 'closeWinOverlay()' }
+        ], true);
     }
+}
+
+function showWin(title, msg, buttons, withConfetti) {
+    document.getElementById('win-title').innerText = title;
+    document.getElementById('win-msg').innerText = msg;
+    const actions = document.getElementById('win-actions');
+    actions.innerHTML = '';
+    (buttons || []).forEach(b => {
+        const el = document.createElement('button');
+        el.type = 'button';
+        el.className = 'duo-btn ' + (b.primary ? 'duo-btn-primary' : 'duo-btn-secondary');
+        el.innerText = b.label;
+        el.setAttribute('onclick', b.fn);
+        actions.appendChild(el);
+    });
+    document.getElementById('win-overlay').style.display = 'flex';
+    if (withConfetti) confettiEffect();
+}
+
+// A part is passed only with every answer right
+function evaluateGatedEnd() {
+    const lec = currentPathLec;
+    const S = uiStrings[currentLang];
+    const total = currentRoundQuestions.length;
+    const wrong = currentRoundQuestions.filter(q => q.userAnswerIndex !== q.correct).length;
+    gatedMode = false;
+
+    if (wrong > 0) {
+        document.getElementById('retry-title').innerText = S.failTitle;
+        document.getElementById('retry-msg').innerText = `${S.failMsgPrefix} ${wrong} ${S.failMsgMid} ${total}. ${S.failMsgSuffix}`;
+        document.getElementById('retry-review-btn').innerText = S.reviewPart;
+        document.getElementById('retry-again-btn').innerText = S.retryQuestions;
+        document.getElementById('retry-overlay').style.display = 'flex';
+        return;
+    }
+
+    gatedQuizActive = false;
+    const state = loadPath(lec.id);
+    if (state.passed.indexOf(gatedPart) === -1) state.passed.push(gatedPart);
+    state.passed.sort((a, b) => a - b);
+    savePath(lec.id, state);
+
+    const isLast = gatedPart >= lec.revision.length - 1;
+    if (isLast) {
+        showWin(S.passTitle, S.passMsgLast, [
+            { label: S.backToPath, primary: true, fn: 'closePathOverlay()' }
+        ], true);
+    } else {
+        showWin(S.passTitle, S.passMsg, [
+            { label: S.nextPart, primary: true, fn: 'nextPart()' },
+            { label: S.backToPath, primary: false, fn: 'closePathOverlay()' }
+        ], true);
+    }
+}
+
+function closeOverlay() {
+    document.getElementById('win-overlay').style.display = 'none';
+    document.getElementById('retry-overlay').style.display = 'none';
+}
+
+function closePathOverlay() {
+    closeOverlay();
+    if (currentPathLec) openRevision(currentPathLec.id);
+}
+
+function nextPart() {
+    closeOverlay();
+    openPart(gatedPart + 1);
+}
+
+function reviewPartAgain() {
+    closeOverlay();
+    openPart(gatedPart);
+}
+
+function retryPartQuiz() {
+    closeOverlay();
+    const lec = currentPathLec;
+    if (!lec || gatedPart < 0) return;
+    currentPartIndex = gatedPart;
+    gatedQuizActive = true;
+    runQuiz(partQuestions(lec, gatedPart), true, true);
+}
+
+function exitQuiz() {
+    if (gatedQuizActive && currentPathLec) {
+        gatedQuizActive = false;
+        gatedMode = false;
+        openRevision(currentPathLec.id);
+        return;
+    }
+    backToMenu();
 }
 
 function confettiEffect() {

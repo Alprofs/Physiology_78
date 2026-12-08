@@ -7,7 +7,7 @@
     <title>Physiology 7 &amp; 8</title>
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
-    <link rel="stylesheet" href="style.css?v=12">
+    <link rel="stylesheet" href="style.css?v=13">
 </head>
 
 <body>
@@ -102,10 +102,24 @@
             <div class="gallery-body"><div id="revision-board" class="revision-board"></div></div>
         </div>
 
+        <!-- One part of the explanation, with its questions at the end -->
+        <div id="part-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" onclick="openRevision(currentPathLec.id)" title="Back">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <h2 class="gallery-title" id="part-title">Part</h2>
+            </header>
+            <div class="gallery-body"><div id="part-board" class="revision-board"></div></div>
+            <footer class="quiz-footer">
+                <button type="button" id="part-start-btn" class="duo-btn duo-btn-primary" onclick="startPartQuizGated()">Start this part's questions</button>
+            </footer>
+        </div>
+
         <!-- Solving Screen (questions) -->
         <div id="quiz-screen" class="screen">
             <header class="quiz-topbar">
-                <button type="button" class="icon-round-btn exit-btn" onclick="backToMenu()" title="Exit">
+                <button type="button" class="icon-round-btn exit-btn" onclick="exitQuiz()" title="Exit">
                     <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
                 </button>
                 <div class="progress-outer">
@@ -158,7 +172,22 @@
                 </div>
                 <h2 id="win-title">Practice Mastered!</h2>
                 <p id="win-msg">You've successfully covered all questions for this module without errors.</p>
-                <button type="button" class="duo-btn duo-btn-primary" style="width: 100%;" onclick="closeWinOverlay()" id="win-home-btn">Back to Menu</button>
+                <div id="win-actions" class="dialog-actions"></div>
+            </div>
+        </div>
+
+        <!-- Part not passed yet -->
+        <div id="retry-overlay" class="overlay">
+            <div class="duo-dialog">
+                <div class="confetti-cannon-icon">
+                    <svg viewBox="0 0 24 24"><path fill="#FF9600" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                </div>
+                <h2 id="retry-title">Another pass needed</h2>
+                <p id="retry-msg"></p>
+                <div class="dialog-actions">
+                    <button type="button" id="retry-review-btn" class="duo-btn duo-btn-secondary" onclick="reviewPartAgain()">Review the part</button>
+                    <button type="button" id="retry-again-btn" class="duo-btn duo-btn-primary" onclick="retryPartQuiz()">Retry the questions</button>
+                </div>
             </div>
         </div>
     </div>
@@ -171,10 +200,10 @@
     </script>
 
     <!-- Data files -->
-    <script src="data_lec7.js?v=12"></script>
-    <script src="data_lec8.js?v=12"></script>
+    <script src="data_lec7.js?v=13"></script>
+    <script src="data_lec8.js?v=13"></script>
 
-    <script src="main.js?v=12"></script>
+    <script src="main.js?v=13"></script>
 </body>
 
 </html>

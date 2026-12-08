@@ -1103,7 +1103,8 @@ allLectures.push({
    "hint": {
     "en": "CVS = heart (pump) + closed system of vessels filled with blood.",
     "ar": "الجهاز القلبي الوعائي = القلب (مضخة) + نظام مغلق من الأوعية مليء بالدم."
-   }
+   },
+   "part": 0
   },
   {
    "q": {
@@ -1128,7 +1129,8 @@ allLectures.push({
    "hint": {
     "en": "Right side → lungs (pulmonary); left side → whole body (systemic).",
     "ar": "الأيمن → الرئتان (رئوية)، والأيسر → الجسم كله (جسمية)."
-   }
+   },
+   "part": 0
   },
   {
    "q": {
@@ -1153,7 +1155,8 @@ allLectures.push({
    "hint": {
     "en": "The 4 functions: transport, protection from blood loss, constant temperature, fluid balance.",
     "ar": "الوظائف الأربع: النقل، الحماية من فقدان الدم، ثبات الحرارة، توازن السوائل."
-   }
+   },
+   "part": 0
   },
   {
    "q": {
@@ -1178,7 +1181,8 @@ allLectures.push({
    "hint": {
     "en": "Excitability, rhythmicity, conductivity, contractility.",
     "ar": "الاستثارة، الإيقاعية، التوصيل، الانقباضية."
-   }
+   },
+   "part": 1
   },
   {
    "q": {
@@ -1203,7 +1207,8 @@ allLectures.push({
    "hint": {
     "en": "Myogenic, not nervous.",
     "ar": "منشأ عضلي وليس عصبيا."
-   }
+   },
+   "part": 1
   },
   {
    "q": {
@@ -1228,7 +1233,8 @@ allLectures.push({
    "hint": {
     "en": "Slow calcium-sodium channels give the plateau.",
     "ar": "القنوات البطيئة تعطي الهضبة."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1253,7 +1259,8 @@ allLectures.push({
    "hint": {
     "en": "Phase 0: fast Na+ channels.",
     "ar": "المرحلة 0: قنوات Na+ السريعة."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1278,7 +1285,8 @@ allLectures.push({
    "hint": {
     "en": "3 Na out, 2 K in.",
     "ar": "3 Na+ للخارج و2 K+ للداخل."
-   }
+   },
+   "part": 2
   },
   {
    "q": {
@@ -1303,7 +1311,8 @@ allLectures.push({
    "hint": {
     "en": "It occupies the whole of systole.",
     "ar": "تشغل فترة الانقباض كلها."
-   }
+   },
+   "part": 3
   },
   {
    "q": {
@@ -1328,7 +1337,8 @@ allLectures.push({
    "hint": {
     "en": "Phase 3, during diastole; a stronger stimulus is needed.",
     "ar": "المرحلة 3 أثناء الانبساط؛ يلزم منبه أقوى."
-   }
+   },
+   "part": 3
   },
   {
    "q": {
@@ -1353,7 +1363,8 @@ allLectures.push({
    "hint": {
     "en": "Its 3 roles: prevent tetanus, prevent fatigue, allow recovery.",
     "ar": "أدوارها الثلاثة: منع التكزز ومنع الإجهاد والاستشفاء."
-   }
+   },
+   "part": 3
   },
   {
    "q": {
@@ -1378,7 +1389,8 @@ allLectures.push({
    "hint": {
     "en": "The SA node has the fastest rhythm and spontaneous depolarization up to firing level.",
     "ar": "للعقدة الجيبية أسرع إيقاع وزوال استقطاب تلقائي حتى مستوى الإطلاق."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1403,7 +1415,8 @@ allLectures.push({
    "hint": {
     "en": "This is vagal escape.",
     "ar": "وهذا هو الهروب من المبهم."
-   }
+   },
+   "part": 4
   },
   {
    "q": {
@@ -1428,7 +1441,8 @@ allLectures.push({
    "hint": {
     "en": "0.02 m/s, due to few intercalated discs.",
     "ar": "0.02 م/ث بسبب قلة الأقراص البينية."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1453,7 +1467,8 @@ allLectures.push({
    "hint": {
     "en": "1.5 to 4 m/s: both ventricles contract simultaneously.",
     "ar": "من 1.5 إلى 4 م/ث: ينقبض البطينان معا."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1478,7 +1493,8 @@ allLectures.push({
    "hint": {
     "en": "The AV delay lets the ventricles fill.",
     "ar": "التأخير يسمح بامتلاء البطينين."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1503,7 +1519,8 @@ allLectures.push({
    "hint": {
     "en": "SA, internodal, AV node, AV bundle, branches, Purkinje.",
     "ar": "SA ثم المسارات ثم AV node ثم AV bundle ثم الفرعان ثم Purkinje."
-   }
+   },
+   "part": 5
   },
   {
    "q": {
@@ -1528,7 +1545,8 @@ allLectures.push({
    "hint": {
     "en": "Sympathetic increases all 4 properties.",
     "ar": "الودي يزيد الخصائص الأربع."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1553,7 +1571,8 @@ allLectures.push({
    "hint": {
     "en": "The ventricular muscle is never innervated by the vagus.",
     "ar": "عضلة البطين لا يصلها المبهم أبدا."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1578,7 +1597,8 @@ allLectures.push({
    "hint": {
     "en": "Vagi continuously send inhibitory impulses at rest.",
     "ar": "المبهم يرسل إشارات مثبطة باستمرار وقت الراحة."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1603,7 +1623,8 @@ allLectures.push({
    "hint": {
     "en": "Ventricles are not affected, so idioventricular rhythm may appear.",
     "ar": "البطينان لا يتأثران لذلك قد يظهر إيقاع بطيني ذاتي."
-   }
+   },
+   "part": 6
   },
   {
    "q": {
@@ -1628,7 +1649,8 @@ allLectures.push({
    "hint": {
     "en": "Tachycardia is above 100.",
     "ar": "وتسارع القلب أعلى من 100."
-   }
+   },
+   "part": 7
   },
   {
    "q": {
@@ -1653,7 +1675,8 @@ allLectures.push({
    "hint": {
     "en": "Smoking, exercise and emotions increase it.",
     "ar": "التدخين والتمرين والانفعال تزيده."
-   }
+   },
+   "part": 7
   },
   {
    "q": {
@@ -1678,7 +1701,8 @@ allLectures.push({
    "hint": {
     "en": "The vasodilator area is in the lower medulla.",
     "ar": "منطقة التوسيع في أسفل النخاع."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1703,7 +1727,8 @@ allLectures.push({
    "hint": {
     "en": "It sends impulses that inhibit the vasoconstrictor center.",
     "ar": "ترسل إشارات تثبط مركز التضييق."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1728,7 +1753,8 @@ allLectures.push({
    "hint": {
     "en": "Both carry baroreceptor and chemoreceptor information.",
     "ar": "كلاهما ينقل معلومات المستقبلات."
-   }
+   },
+   "part": 8
   },
   {
    "q": {
@@ -1753,7 +1779,8 @@ allLectures.push({
    "hint": {
     "en": "It comes from impulses of the respiratory center.",
     "ar": "ينتج عن إشارات مركز التنفس."
-   }
+   },
+   "part": 9
   },
   {
    "q": {
@@ -1778,7 +1805,8 @@ allLectures.push({
    "hint": {
     "en": "Bodies hold chemoreceptors; sinuses hold baroreceptors.",
     "ar": "الأجسام فيها chemoreceptors والجيوب فيها baroreceptors."
-   }
+   },
+   "part": 9
   },
   {
    "q": {
@@ -1803,7 +1831,8 @@ allLectures.push({
    "hint": {
     "en": "This inverse relation is Marey's law.",
     "ar": "هذه العلاقة العكسية هي قانون ماري."
-   }
+   },
+   "part": 9
   },
   {
    "q": {
@@ -1828,7 +1857,8 @@ allLectures.push({
    "hint": {
     "en": "The result is decreased vagal tone and increased heart rate.",
     "ar": "النتيجة نقص نغمة المبهم وزيادة معدل القلب."
-   }
+   },
+   "part": 9
   },
   {
    "q": {
@@ -1853,7 +1883,8 @@ allLectures.push({
    "hint": {
     "en": "Stretch receptors in the right atrium send impulses via sympathetic nerves.",
     "ar": "مستقبلات الشد في الأذين الأيمن ترسل عبر الأعصاب الودية."
-   }
+   },
+   "part": 9
   },
   {
    "q": {
@@ -1878,7 +1909,8 @@ allLectures.push({
    "hint": {
     "en": "Used in treatment of heart failure.",
     "ar": "يستخدم في علاج فشل القلب."
-   }
+   },
+   "part": 10
   },
   {
    "q": {
@@ -1903,7 +1935,8 @@ allLectures.push({
    "hint": {
     "en": "Above 40 C the rate may decrease.",
     "ar": "فوق 40 درجة قد ينخفض المعدل."
-   }
+   },
+   "part": 10
   },
   {
    "q": {
@@ -1928,7 +1961,8 @@ allLectures.push({
    "hint": {
     "en": "Stroke volume per beat, cardiac output per minute.",
     "ar": "حجم الضربة لكل نبضة والنتاج لكل دقيقة."
-   }
+   },
+   "part": 11
   },
   {
    "q": {
@@ -1953,7 +1987,8 @@ allLectures.push({
    "hint": {
     "en": "Lowest at 4 AM (circadian rhythm).",
     "ar": "الأقل الساعة 4 فجرا."
-   }
+   },
+   "part": 11
   },
   {
    "q": {
@@ -1978,7 +2013,8 @@ allLectures.push({
    "hint": {
     "en": "It rises to 90/60 in the first weeks, then to 120/80 in adults.",
     "ar": "يرتفع إلى 90/60 في الأسابيع الأولى ثم 120/80 للبالغ."
-   }
+   },
+   "part": 11
   },
   {
    "q": {
@@ -2003,7 +2039,8 @@ allLectures.push({
    "hint": {
     "en": "Systolic pressure remains constant.",
     "ar": "الانقباضي يبقى ثابتا."
-   }
+   },
+   "part": 12
   },
   {
    "q": {
@@ -2028,7 +2065,8 @@ allLectures.push({
    "hint": {
     "en": "Arterioles and capillaries are the site of resistance.",
     "ar": "الشرينات والشعيرات مكان المقاومة."
-   }
+   },
+   "part": 12
   },
   {
    "q": {
@@ -2053,7 +2091,8 @@ allLectures.push({
    "hint": {
     "en": "Compensation fails and venous return and cardiac output fall.",
     "ar": "يفشل التعويض وينقص الراجع الوريدي والنتاج."
-   }
+   },
+   "part": 12
   },
   {
    "q": {
@@ -2078,7 +2117,8 @@ allLectures.push({
    "hint": {
     "en": "Increased circulatory capacity.",
     "ar": "زيادة سعة الدورة."
-   }
+   },
+   "part": 12
   },
   {
    "q": {
@@ -2103,7 +2143,8 @@ allLectures.push({
    "hint": {
     "en": "Loss of elasticity of the arterial wall.",
     "ar": "فقد مرونة جدار الشريان."
-   }
+   },
+   "part": 12
   },
   {
    "q": {
@@ -2128,7 +2169,8 @@ allLectures.push({
    "hint": {
     "en": "A listed physiological variation.",
     "ar": "من التغيرات الفسيولوجية."
-   }
+   },
+   "part": 12
   }
  ],
  "essay": [
