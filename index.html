@@ -4,24 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Physiology 7 &amp; 8 — Terms, Questions, Parts</title>
+    <title>Physiology 7 &amp; 8</title>
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
-    <link rel="stylesheet" href="style.css?v=2">
-    <link rel="stylesheet" href="extra.css?v=2">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
     <div id="app-container">
 
-        <!-- Home -->
+        <!-- Home Screen -->
         <div id="home-screen" class="screen active">
             <header class="top-nav-bar">
-                <span class="sheet-pill" id="home-pill">Physiology — quiz prep</span>
-                <h1 class="brand-title" id="brand-title">Physiology 7 &amp; 8</h1>
-                <p class="brand-subtitle" id="brand-sub">Terms first, then questions on the terms, then the lecture part by part</p>
+                <span class="sheet-pill" id="home-pill">Physiology Practice</span>
+                <h1 class="brand-title">Physiology<br>7 &amp; 8</h1>
+                <p class="brand-subtitle" id="home-subtitle">Terms, explanation and questions, lecture by lecture</p>
             </header>
+
             <main class="modes-grid" id="home-grid"></main>
+
             <footer id="home-footer">
                 <p class="created-by">This website was created by</p>
                 <div class="author-wrapper">
@@ -30,30 +31,128 @@
             </footer>
         </div>
 
-        <!-- Lecture -->
-        <div id="lecture-screen" class="screen">
+        <!-- Lecture menu: three modes -->
+        <div id="menu-screen" class="screen">
             <header class="quiz-topbar">
-                <button type="button" class="icon-round-btn exit-btn" id="back-btn" title="Back">
+                <button type="button" class="icon-round-btn exit-btn" onclick="goHome()" title="Back">
                     <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
                 </button>
-                <h2 class="gallery-title" id="lec-title">Lecture</h2>
+                <h2 class="gallery-title" id="menu-title">Lecture</h2>
             </header>
-            <nav class="stage-nav" id="stage-nav"></nav>
-            <div class="gallery-body lecture-body" id="lecture-body"></div>
+            <div class="gallery-body"><main class="modes-grid" id="menu-grid"></main></div>
+        </div>
+
+        <!-- Terms Screen -->
+        <div id="terms-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" onclick="backToMenu()" title="Back">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <h2 class="gallery-title" id="terms-title">Terms</h2>
+            </header>
+            <div class="gallery-body">
+                <div class="terms-toolbar">
+                    <input type="search" id="terms-search" class="term-search" placeholder="Search a term…" autocomplete="off">
+                    <span class="terms-count" id="terms-count"></span>
+                </div>
+                <div class="terms-card">
+                    <table class="terms-table">
+                        <thead>
+                            <tr>
+                                <th id="terms-head-en">English term</th>
+                                <th id="terms-head-ar">Arabic</th>
+                            </tr>
+                        </thead>
+                        <tbody id="terms-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Revision Screen (explanation) -->
+        <div id="revision-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" onclick="backToMenu()" title="Back">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <h2 class="gallery-title" id="rev-title">Explanation</h2>
+            </header>
+            <div class="gallery-body"><div id="revision-board" class="revision-board"></div></div>
+        </div>
+
+        <!-- Solving Screen (questions) -->
+        <div id="quiz-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" onclick="backToMenu()" title="Exit">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <div class="progress-outer">
+                    <div id="bar" class="progress-inner">
+                        <span class="progress-shine"></span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="quiz-scroll-body">
+                <div class="meta-strip">
+                    <span id="round-info" class="round-badge">Round 1</span>
+                    <span id="counter" class="counter-badge">0 / 0</span>
+                </div>
+
+                <div class="question-container">
+                    <div id="q-txt" class="question-text">...</div>
+                </div>
+
+                <!-- MCQ options -->
+                <div id="opt-box" class="options-grid"></div>
+
+                <!-- Explanation Box (MCQ Mode) -->
+                <div id="hint-box" class="duo-hint-card">
+                    <div class="hint-header">
+                        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74c0-3.86-3.14-7-7-7z"/></svg>
+                        <span id="hint-title">Key Fact</span>
+                    </div>
+                    <div id="hint-content" class="hint-body"></div>
+                </div>
+            </div>
+
+            <footer class="quiz-footer">
+                <button type="button" id="prev-btn" class="duo-btn duo-btn-secondary" onclick="goPrev()">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6l6 6l1.41-1.41L10.83 12z"/></svg>
+                    <span id="prev-label">Prev</span>
+                </button>
+                <button type="button" id="next-btn" class="duo-btn duo-btn-primary" onclick="goNext()">
+                    <span id="next-label">Next</span>
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 6L8.59 7.41L13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                </button>
+            </footer>
+        </div>
+
+        <!-- Success Modal -->
+        <div id="win-overlay" class="overlay">
+            <div class="duo-dialog">
+                <div class="confetti-cannon-icon">
+                    <svg viewBox="0 0 24 24"><path fill="#58CC02" d="M12 2L1 21h22L12 2zm0 3.99L19.53 19H4.47L12 5.99zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z"/></svg>
+                </div>
+                <h2 id="win-title">Practice Mastered!</h2>
+                <p id="win-msg">You've successfully covered all questions for this module without errors.</p>
+                <button type="button" class="duo-btn duo-btn-primary" style="width: 100%;" onclick="closeWinOverlay()" id="win-home-btn">Back to Menu</button>
+            </div>
         </div>
     </div>
 
-    <button type="button" id="lang-fab" aria-label="Switch Language">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg>
-        <span id="lang-fab-label">AR</span>
-    </button>
+    <!-- Language toggle (always fixed) -->
+    <button type="button" id="lang-fab" onclick="toggleLanguage()" aria-label="Switch Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span id="lang-fab-label">AR</span></button>
 
     <script>
         let allLectures = [];
     </script>
-    <script src="data_lec7.js"></script>
-    <script src="data_lec8.js"></script>
-    <script src="app.js"></script>
+
+    <!-- Data files -->
+    <script src="data_lec7.js?v=3"></script>
+    <script src="data_lec8.js?v=3"></script>
+
+    <script src="main.js?v=3"></script>
 </body>
 
 </html>

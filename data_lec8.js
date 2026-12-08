@@ -254,877 +254,7 @@ allLectures.push({
    "ar": "اختناق"
   }
  ],
- "termQuiz": [
-  {
-   "term": "Respiration",
-   "q": {
-    "en": "What is the Arabic meaning of \"Respiration\"?",
-    "ar": "ما معنى «Respiration» بالعربي؟"
-   },
-   "opts": [
-    "آلية احتياطية",
-    "ترشح",
-    "التنفس",
-    "الضغط عبر الرئة"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Ventilation",
-   "q": {
-    "en": "What is the Arabic meaning of \"Ventilation\"?",
-    "ar": "ما معنى «Ventilation» بالعربي؟"
-   },
-   "opts": [
-    "التهوية",
-    "مرونة الرئة",
-    "ميتهيموجلوبين",
-    "نقص أكسجين الأنسجة"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Gas exchange",
-   "q": {
-    "en": "What is the Arabic meaning of \"Gas exchange\"?",
-    "ar": "ما معنى «Gas exchange» بالعربي؟"
-   },
-   "opts": [
-    "نقل الغازات",
-    "توازن الحموضة والقلوية",
-    "غشاء الجنب",
-    "تبادل الغازات"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Gas transport",
-   "q": {
-    "en": "What is the Arabic meaning of \"Gas transport\"?",
-    "ar": "ما معنى «Gas transport» بالعربي؟"
-   },
-   "opts": [
-    "جلطة",
-    "نقل الغازات",
-    "منطقة التوصيل",
-    "التهوية"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Alveolus / Alveoli",
-   "q": {
-    "en": "What is the Arabic meaning of \"Alveolus / Alveoli\"?",
-    "ar": "ما معنى «Alveolus / Alveoli» بالعربي؟"
-   },
-   "opts": [
-    "إصدار الصوت",
-    "الحويصلة / الحويصلات",
-    "زرقة",
-    "التنفس"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Lungs",
-   "q": {
-    "en": "What is the Arabic meaning of \"Lungs\"?",
-    "ar": "ما معنى «Lungs» بالعربي؟"
-   },
-   "opts": [
-    "متلازمة الضائقة التنفسية",
-    "الرئتان",
-    "منطقة التبادل",
-    "جلطة"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Chest wall",
-   "q": {
-    "en": "What is the Arabic meaning of \"Chest wall\"?",
-    "ar": "ما معنى «Chest wall» بالعربي؟"
-   },
-   "opts": [
-    "انعدام الأكسجين",
-    "جدار الصدر",
-    "زيادة CO2 في الدم",
-    "المجموعة التنفسية الظهرية"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Conducting zone",
-   "q": {
-    "en": "What is the Arabic meaning of \"Conducting zone\"?",
-    "ar": "ما معنى «Conducting zone» بالعربي؟"
-   },
-   "opts": [
-    "اختناق",
-    "مستقبلات كيميائية",
-    "منطقة التوصيل",
-    "التنفس الخارجي / الداخلي"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Respiratory zone",
-   "q": {
-    "en": "What is the Arabic meaning of \"Respiratory zone\"?",
-    "ar": "ما معنى «Respiratory zone» بالعربي؟"
-   },
-   "opts": [
-    "منطقة التوصيل",
-    "نقل الغازات",
-    "الرئتان",
-    "منطقة التبادل"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Larynx",
-   "q": {
-    "en": "What is the Arabic meaning of \"Larynx\"?",
-    "ar": "ما معنى «Larynx» بالعربي؟"
-   },
-   "opts": [
-    "نقص أكسجين الدم",
-    "الحنجرة",
-    "مستقبلات كيميائية",
-    "غشاء الجنب"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Mucus",
-   "q": {
-    "en": "What is the Arabic meaning of \"Mucus\"?",
-    "ar": "ما معنى «Mucus» بالعربي؟"
-   },
-   "opts": [
-    "توازن الحموضة والقلوية",
-    "العضلات الوربية الخارجية",
-    "انهيار",
-    "المخاط"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Cilia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Cilia\"?",
-    "ar": "ما معنى «Cilia» بالعربي؟"
-   },
-   "opts": [
-    "المركز المطيل للشهيق",
-    "توازن الحموضة والقلوية",
-    "زرقة",
-    "الأهداب"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Olfactory receptors",
-   "q": {
-    "en": "What is the Arabic meaning of \"Olfactory receptors\"?",
-    "ar": "ما معنى «Olfactory receptors» بالعربي؟"
-   },
-   "opts": [
-    "مستقبلات الشم",
-    "الرئتان",
-    "ميتهيموجلوبين",
-    "المركز الداعم للتنفس"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Phonation",
-   "q": {
-    "en": "What is the Arabic meaning of \"Phonation\"?",
-    "ar": "ما معنى «Phonation» بالعربي؟"
-   },
-   "opts": [
-    "قانون بويل",
-    "سيانيد",
-    "انهيار",
-    "إصدار الصوت"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Acid-base balance",
-   "q": {
-    "en": "What is the Arabic meaning of \"Acid-base balance\"?",
-    "ar": "ما معنى «Acid-base balance» بالعربي؟"
-   },
-   "opts": [
-    "تبادل الغازات",
-    "نقطة الإيقاف",
-    "توازن الحموضة والقلوية",
-    "زيادة CO2 في الدم"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "External / Internal respiration",
-   "q": {
-    "en": "What is the Arabic meaning of \"External / Internal respiration\"?",
-    "ar": "ما معنى «External / Internal respiration» بالعربي؟"
-   },
-   "opts": [
-    "مستقبلات كيميائية",
-    "مرض الغشاء الهلامي",
-    "التنفس الخارجي / الداخلي",
-    "قانون بويل"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Inspiration",
-   "q": {
-    "en": "What is the Arabic meaning of \"Inspiration\"?",
-    "ar": "ما معنى «Inspiration» بالعربي؟"
-   },
-   "opts": [
-    "سيرفاكتانت (مادة خافضة للتوتر السطحي)",
-    "الشهيق",
-    "دهن فوسفوري",
-    "زيادة CO2 في الدم"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Expiration",
-   "q": {
-    "en": "What is the Arabic meaning of \"Expiration\"?",
-    "ar": "ما معنى «Expiration» بالعربي؟"
-   },
-   "opts": [
-    "الزفير",
-    "إصدار الصوت",
-    "التوتر السطحي",
-    "المركز الداعم للتنفس"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Pressure gradient",
-   "q": {
-    "en": "What is the Arabic meaning of \"Pressure gradient\"?",
-    "ar": "ما معنى «Pressure gradient» بالعربي؟"
-   },
-   "opts": [
-    "فرق الضغط",
-    "نقص أكسجين الدم",
-    "قانون بويل",
-    "نقص أكسجين الأنسجة"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Sub-atmospheric",
-   "q": {
-    "en": "What is the Arabic meaning of \"Sub-atmospheric\"?",
-    "ar": "ما معنى «Sub-atmospheric» بالعربي؟"
-   },
-   "opts": [
-    "نقص أكسجين الأنسجة",
-    "المركز الداعم للتنفس",
-    "زيادة CO2 في الدم",
-    "أقل من الضغط الجوي"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Boyle's law",
-   "q": {
-    "en": "What is the Arabic meaning of \"Boyle's law\"?",
-    "ar": "ما معنى «Boyle's law» بالعربي؟"
-   },
-   "opts": [
-    "قانون بويل",
-    "العضلات الوربية الخارجية",
-    "ضغط الغشاء الجنبي",
-    "السائل المخي الشوكي"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Diaphragm",
-   "q": {
-    "en": "What is the Arabic meaning of \"Diaphragm\"?",
-    "ar": "ما معنى «Diaphragm» بالعربي؟"
-   },
-   "opts": [
-    "سمّي للأنسجة",
-    "زيادة CO2 في الدم",
-    "الحجاب الحاجز",
-    "منطقة التبادل"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "External intercostal muscles",
-   "q": {
-    "en": "What is the Arabic meaning of \"External intercostal muscles\"?",
-    "ar": "ما معنى «External intercostal muscles» بالعربي؟"
-   },
-   "opts": [
-    "الحجاب الحاجز",
-    "المركز التنفسي",
-    "العضلات الوربية الخارجية",
-    "زيادة CO2 في الدم"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Intrapleural pressure",
-   "q": {
-    "en": "What is the Arabic meaning of \"Intrapleural pressure\"?",
-    "ar": "ما معنى «Intrapleural pressure» بالعربي؟"
-   },
-   "opts": [
-    "متلازمة الضائقة التنفسية",
-    "ضغط الغشاء الجنبي",
-    "إصدار الصوت",
-    "حموضة الدم"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Trans-pulmonary pressure",
-   "q": {
-    "en": "What is the Arabic meaning of \"Trans-pulmonary pressure\"?",
-    "ar": "ما معنى «Trans-pulmonary pressure» بالعربي؟"
-   },
-   "opts": [
-    "الحنجرة",
-    "سمّي للأنسجة",
-    "الضغط عبر الرئة",
-    "راكد"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Lung recoil",
-   "q": {
-    "en": "What is the Arabic meaning of \"Lung recoil\"?",
-    "ar": "ما معنى «Lung recoil» بالعربي؟"
-   },
-   "opts": [
-    "ارتداد الرئة",
-    "منطقة التوصيل",
-    "المركز التنفسي",
-    "التنفس"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Tidal volume",
-   "q": {
-    "en": "What is the Arabic meaning of \"Tidal volume\"?",
-    "ar": "ما معنى «Tidal volume» بالعربي؟"
-   },
-   "opts": [
-    "توازن الحموضة والقلوية",
-    "راكد",
-    "حجم النفس",
-    "أول أكسيد الكربون"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Anatomical dead space",
-   "q": {
-    "en": "What is the Arabic meaning of \"Anatomical dead space\"?",
-    "ar": "ما معنى «Anatomical dead space» بالعربي؟"
-   },
-   "opts": [
-    "الحيز الميت التشريحي",
-    "التهوية",
-    "الحجاب الحاجز",
-    "حموضة الدم"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Pleura",
-   "q": {
-    "en": "What is the Arabic meaning of \"Pleura\"?",
-    "ar": "ما معنى «Pleura» بالعربي؟"
-   },
-   "opts": [
-    "راكد",
-    "غشاء الجنب",
-    "المركز المطيل للشهيق",
-    "سيرفاكتانت (مادة خافضة للتوتر السطحي)"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Lung elasticity",
-   "q": {
-    "en": "What is the Arabic meaning of \"Lung elasticity\"?",
-    "ar": "ما معنى «Lung elasticity» بالعربي؟"
-   },
-   "opts": [
-    "الرئتان",
-    "مرونة الرئة",
-    "الضغط عبر الرئة",
-    "ضغط الغشاء الجنبي"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Surface tension",
-   "q": {
-    "en": "What is the Arabic meaning of \"Surface tension\"?",
-    "ar": "ما معنى «Surface tension» بالعربي؟"
-   },
-   "opts": [
-    "مستقبلات كيميائية",
-    "التوتر السطحي",
-    "اختناق",
-    "العضلات الوربية الخارجية"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Surfactant",
-   "q": {
-    "en": "What is the Arabic meaning of \"Surfactant\"?",
-    "ar": "ما معنى «Surfactant» بالعربي؟"
-   },
-   "opts": [
-    "راكد",
-    "سيرفاكتانت (مادة خافضة للتوتر السطحي)",
-    "نقص أكسجين الدم",
-    "الحيز الميت التشريحي"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Type II alveolar cells",
-   "q": {
-    "en": "What is the Arabic meaning of \"Type II alveolar cells\"?",
-    "ar": "ما معنى «Type II alveolar cells» بالعربي؟"
-   },
-   "opts": [
-    "زرقة",
-    "قانون بويل",
-    "خلايا الحويصلات النوع الثاني",
-    "منطقة التبادل"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Phospholipid",
-   "q": {
-    "en": "What is the Arabic meaning of \"Phospholipid\"?",
-    "ar": "ما معنى «Phospholipid» بالعربي؟"
-   },
-   "opts": [
-    "التنفس الخارجي / الداخلي",
-    "دهن فوسفوري",
-    "التهوية",
-    "المجموعة التنفسية الظهرية"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Transudation",
-   "q": {
-    "en": "What is the Arabic meaning of \"Transudation\"?",
-    "ar": "ما معنى «Transudation» بالعربي؟"
-   },
-   "opts": [
-    "الرئتان",
-    "الشهيق",
-    "فرق الضغط",
-    "ترشح"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Collapse",
-   "q": {
-    "en": "What is the Arabic meaning of \"Collapse\"?",
-    "ar": "ما معنى «Collapse» بالعربي؟"
-   },
-   "opts": [
-    "مستقبلات كيميائية",
-    "أول أكسيد الكربون",
-    "انهيار",
-    "ضغط الغشاء الجنبي"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Respiratory distress syndrome",
-   "q": {
-    "en": "What is the Arabic meaning of \"Respiratory distress syndrome\"?",
-    "ar": "ما معنى «Respiratory distress syndrome» بالعربي؟"
-   },
-   "opts": [
-    "نقل الغازات",
-    "التهوية",
-    "جدار الصدر",
-    "متلازمة الضائقة التنفسية"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Hyaline membrane disease",
-   "q": {
-    "en": "What is the Arabic meaning of \"Hyaline membrane disease\"?",
-    "ar": "ما معنى «Hyaline membrane disease» بالعربي؟"
-   },
-   "opts": [
-    "السائل المخي الشوكي",
-    "مرض الغشاء الهلامي",
-    "دهن فوسفوري",
-    "توازن الحموضة والقلوية"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Respiratory center",
-   "q": {
-    "en": "What is the Arabic meaning of \"Respiratory center\"?",
-    "ar": "ما معنى «Respiratory center» بالعربي؟"
-   },
-   "opts": [
-    "المركز التنفسي",
-    "السائل المخي الشوكي",
-    "حموضة الدم",
-    "الحجاب الحاجز"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Dorsal respiratory group",
-   "q": {
-    "en": "What is the Arabic meaning of \"Dorsal respiratory group\"?",
-    "ar": "ما معنى «Dorsal respiratory group» بالعربي؟"
-   },
-   "opts": [
-    "المجموعة التنفسية الظهرية",
-    "ارتداد الرئة",
-    "الضغط عبر الرئة",
-    "ضغط الغشاء الجنبي"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Ventral respiratory group",
-   "q": {
-    "en": "What is the Arabic meaning of \"Ventral respiratory group\"?",
-    "ar": "ما معنى «Ventral respiratory group» بالعربي؟"
-   },
-   "opts": [
-    "سيانيد",
-    "التهوية",
-    "المركز التنفسي",
-    "المجموعة التنفسية البطنية"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Pneumotaxic center",
-   "q": {
-    "en": "What is the Arabic meaning of \"Pneumotaxic center\"?",
-    "ar": "ما معنى «Pneumotaxic center» بالعربي؟"
-   },
-   "opts": [
-    "ترشح",
-    "المركز الداعم للتنفس",
-    "المخاط",
-    "نقص أكسجين الأنسجة"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Apneustic center",
-   "q": {
-    "en": "What is the Arabic meaning of \"Apneustic center\"?",
-    "ar": "ما معنى «Apneustic center» بالعربي؟"
-   },
-   "opts": [
-    "الضغط عبر الرئة",
-    "آلية احتياطية",
-    "سمّي للأنسجة",
-    "المركز المطيل للشهيق"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Switch-off point",
-   "q": {
-    "en": "What is the Arabic meaning of \"Switch-off point\"?",
-    "ar": "ما معنى «Switch-off point» بالعربي؟"
-   },
-   "opts": [
-    "الحنجرة",
-    "نقطة الإيقاف",
-    "المركز الداعم للتنفس",
-    "انعدام الأكسجين"
-   ],
-   "correct": 1
-  },
-  {
-   "term": "Overdrive mechanism",
-   "q": {
-    "en": "What is the Arabic meaning of \"Overdrive mechanism\"?",
-    "ar": "ما معنى «Overdrive mechanism» بالعربي؟"
-   },
-   "opts": [
-    "سيرفاكتانت (مادة خافضة للتوتر السطحي)",
-    "المركز المطيل للشهيق",
-    "آلية احتياطية",
-    "انهيار"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Chemoreceptors",
-   "q": {
-    "en": "What is the Arabic meaning of \"Chemoreceptors\"?",
-    "ar": "ما معنى «Chemoreceptors» بالعربي؟"
-   },
-   "opts": [
-    "انعدام الأكسجين",
-    "منطقة التوصيل",
-    "مستقبلات كيميائية",
-    "الضغط عبر الرئة"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Cerebrospinal fluid (CSF)",
-   "q": {
-    "en": "What is the Arabic meaning of \"Cerebrospinal fluid (CSF)\"?",
-    "ar": "ما معنى «Cerebrospinal fluid (CSF)» بالعربي؟"
-   },
-   "opts": [
-    "السائل المخي الشوكي",
-    "ضغط الغشاء الجنبي",
-    "آلية احتياطية",
-    "المركز التنفسي"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Carotid / Aortic bodies",
-   "q": {
-    "en": "What is the Arabic meaning of \"Carotid / Aortic bodies\"?",
-    "ar": "ما معنى «Carotid / Aortic bodies» بالعربي؟"
-   },
-   "opts": [
-    "الجسمان السباتي / الأورطي",
-    "فرق الضغط",
-    "الحجاب الحاجز",
-    "ارتداد الرئة"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Hypoxemia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Hypoxemia\"?",
-    "ar": "ما معنى «Hypoxemia» بالعربي؟"
-   },
-   "opts": [
-    "ترشح",
-    "راكد",
-    "الحجاب الحاجز",
-    "نقص أكسجين الدم"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Hypercapnia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Hypercapnia\"?",
-    "ar": "ما معنى «Hypercapnia» بالعربي؟"
-   },
-   "opts": [
-    "حموضة الدم",
-    "الضغط عبر الرئة",
-    "زيادة CO2 في الدم",
-    "جدار الصدر"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Acidosis",
-   "q": {
-    "en": "What is the Arabic meaning of \"Acidosis\"?",
-    "ar": "ما معنى «Acidosis» بالعربي؟"
-   },
-   "opts": [
-    "حموضة الدم",
-    "ضغط الغشاء الجنبي",
-    "تبادل الغازات",
-    "الزفير"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Hypoxia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Hypoxia\"?",
-    "ar": "ما معنى «Hypoxia» بالعربي؟"
-   },
-   "opts": [
-    "دهن فوسفوري",
-    "نقل الغازات",
-    "المخاط",
-    "نقص أكسجين الأنسجة"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Anoxia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Anoxia\"?",
-    "ar": "ما معنى «Anoxia» بالعربي؟"
-   },
-   "opts": [
-    "آلية احتياطية",
-    "مرونة الرئة",
-    "ترشح",
-    "انعدام الأكسجين"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Anemia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Anemia\"?",
-    "ar": "ما معنى «Anemia» بالعربي؟"
-   },
-   "opts": [
-    "أنيميا",
-    "أقل من الضغط الجوي",
-    "السائل المخي الشوكي",
-    "تبادل الغازات"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Carbon monoxide",
-   "q": {
-    "en": "What is the Arabic meaning of \"Carbon monoxide\"?",
-    "ar": "ما معنى «Carbon monoxide» بالعربي؟"
-   },
-   "opts": [
-    "أول أكسيد الكربون",
-    "أقل من الضغط الجوي",
-    "مستقبلات كيميائية",
-    "الحجاب الحاجز"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Methemoglobin",
-   "q": {
-    "en": "What is the Arabic meaning of \"Methemoglobin\"?",
-    "ar": "ما معنى «Methemoglobin» بالعربي؟"
-   },
-   "opts": [
-    "المجموعة التنفسية البطنية",
-    "سيانيد",
-    "ميتهيموجلوبين",
-    "التهوية"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Stagnant",
-   "q": {
-    "en": "What is the Arabic meaning of \"Stagnant\"?",
-    "ar": "ما معنى «Stagnant» بالعربي؟"
-   },
-   "opts": [
-    "راكد",
-    "العضلات الوربية الخارجية",
-    "سمّي للأنسجة",
-    "التنفس الخارجي / الداخلي"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Thrombosis",
-   "q": {
-    "en": "What is the Arabic meaning of \"Thrombosis\"?",
-    "ar": "ما معنى «Thrombosis» بالعربي؟"
-   },
-   "opts": [
-    "الضغط عبر الرئة",
-    "نقص أكسجين الأنسجة",
-    "جلطة",
-    "مرونة الرئة"
-   ],
-   "correct": 2
-  },
-  {
-   "term": "Histotoxic",
-   "q": {
-    "en": "What is the Arabic meaning of \"Histotoxic\"?",
-    "ar": "ما معنى «Histotoxic» بالعربي؟"
-   },
-   "opts": [
-    "سمّي للأنسجة",
-    "غشاء الجنب",
-    "نقل الغازات",
-    "المركز الداعم للتنفس"
-   ],
-   "correct": 0
-  },
-  {
-   "term": "Cyanide",
-   "q": {
-    "en": "What is the Arabic meaning of \"Cyanide\"?",
-    "ar": "ما معنى «Cyanide» بالعربي؟"
-   },
-   "opts": [
-    "المخاط",
-    "المجموعة التنفسية الظهرية",
-    "أقل من الضغط الجوي",
-    "سيانيد"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Cyanosis",
-   "q": {
-    "en": "What is the Arabic meaning of \"Cyanosis\"?",
-    "ar": "ما معنى «Cyanosis» بالعربي؟"
-   },
-   "opts": [
-    "الرئتان",
-    "نقطة الإيقاف",
-    "أقل من الضغط الجوي",
-    "زرقة"
-   ],
-   "correct": 3
-  },
-  {
-   "term": "Asphyxia",
-   "q": {
-    "en": "What is the Arabic meaning of \"Asphyxia\"?",
-    "ar": "ما معنى «Asphyxia» بالعربي؟"
-   },
-   "opts": [
-    "متلازمة الضائقة التنفسية",
-    "الرئتان",
-    "اختناق",
-    "حجم النفس"
-   ],
-   "correct": 2
-  }
- ],
- "parts": [
+ "revision": [
   {
    "title": {
     "en": "Respiration: definition and aims",
@@ -1184,58 +314,6 @@ allLectures.push({
      "val2": {
       "en": "Gas exchange between *blood vessels and cells*.",
       "ar": "تبادل الغازات بين *الأوعية والخلايا*."
-     }
-    }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "The **aim of respiration** is to:",
-      "ar": "**هدف التنفس** هو:"
-     },
-     "opts": {
-      "en": [
-       "Deliver O2 to tissues and remove CO2",
-       "Deliver CO2 to tissues",
-       "Produce O2",
-       "Remove O2 from the blood"
-      ],
-      "ar": [
-       "توصيل O2 للأنسجة والتخلص من CO2",
-       "توصيل CO2 للأنسجة",
-       "إنتاج O2",
-       "إزالة O2 من الدم"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Two aims: deliver O2, remove CO2.",
-      "ar": "هدفان: توصيل O2 والتخلص من CO2."
-     }
-    },
-    {
-     "q": {
-      "en": "**Internal respiration** is gas exchange between:",
-      "ar": "**التنفس الداخلي** هو تبادل الغازات بين:"
-     },
-     "opts": {
-      "en": [
-       "Blood vessels and cells",
-       "Atmosphere and lung",
-       "Alveoli and blood vessels only",
-       "Lung and chest wall"
-      ],
-      "ar": [
-       "الأوعية الدموية والخلايا",
-       "الجو والرئة",
-       "الحويصلات والأوعية فقط",
-       "الرئة وجدار الصدر"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "External respiration is between atmosphere and lung.",
-      "ar": "الخارجي بين الجو والرئة."
      }
     }
    ]
@@ -1323,58 +401,6 @@ allLectures.push({
       }
      ]
     }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "The **conducting zone** does NOT:",
-      "ar": "**منطقة التوصيل** لا:"
-     },
-     "opts": {
-      "en": [
-       "Perform gas exchange",
-       "Warm the inspired air",
-       "Filter the inspired air",
-       "Help in phonation"
-      ],
-      "ar": [
-       "تقوم بتبادل الغازات",
-       "تسخن الهواء",
-       "تفلتر الهواء",
-       "تساعد في الكلام"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Gas exchange occurs in the respiratory zone.",
-      "ar": "التبادل في منطقة التبادل."
-     }
-    },
-    {
-     "q": {
-      "en": "**Gas exchange** takes place in the:",
-      "ar": "**تبادل الغازات** يحدث في:"
-     },
-     "opts": {
-      "en": [
-       "Respiratory bronchioles and alveolar sacs",
-       "Trachea",
-       "Larynx",
-       "Bronchi"
-      ],
-      "ar": [
-       "القصيبات التنفسية والأكياس الحويصلية",
-       "القصبة الهوائية",
-       "الحنجرة",
-       "الشعب الهوائية"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Respiratory zone.",
-      "ar": "منطقة التبادل."
-     }
-    }
    ]
   },
   {
@@ -1414,133 +440,6 @@ allLectures.push({
      "content": {
       "en": "Resting *tidal volume = 500 ml*. Air in the conducting zone = *anatomical dead space* (about *150 ml*). *TV = VD + VA*.",
       "ar": "حجم النفس في الراحة *= 500 مل*. الهواء في منطقة التوصيل = *الحيز الميت التشريحي* (نحو *150 مل*). *TV = VD + VA*."
-     }
-    }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "**Pulmonary ventilation** is:",
-      "ar": "**التهوية الرئوية** هي:"
-     },
-     "opts": {
-      "en": [
-       "Mechanical inflow and outflow of air between atmosphere and alveoli",
-       "Gas exchange between alveoli and blood",
-       "Transport of gases in blood",
-       "Exchange between blood and cells"
-      ],
-      "ar": [
-       "دخول وخروج الهواء ميكانيكيا بين الجو والحويصلات",
-       "تبادل الغازات بين الحويصلات والدم",
-       "نقل الغازات في الدم",
-       "التبادل بين الدم والخلايا"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It is the first step of respiration.",
-      "ar": "هي الخطوة الأولى للتنفس."
-     }
-    },
-    {
-     "q": {
-      "en": "The **normal respiratory rate** is:",
-      "ar": "**معدل التنفس الطبيعي**:"
-     },
-     "opts": {
-      "en": [
-       "12 to 18 per minute",
-       "30 to 40 per minute",
-       "5 to 8 per minute",
-       "70 per minute"
-      ],
-      "ar": [
-       "12 إلى 18 في الدقيقة",
-       "30 إلى 40 في الدقيقة",
-       "5 إلى 8 في الدقيقة",
-       "70 في الدقيقة"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Normal resting rate.",
-      "ar": "المعدل الطبيعي في الراحة."
-     }
-    },
-    {
-     "q": {
-      "en": "According to **Boyle's law**, when the volume of a chamber increases, its pressure:",
-      "ar": "حسب **قانون بويل**، عندما يزيد حجم الحيز فإن ضغطه:"
-     },
-     "opts": {
-      "en": [
-       "Decreases",
-       "Increases",
-       "Does not change",
-       "Doubles"
-      ],
-      "ar": [
-       "يقل",
-       "يزيد",
-       "لا يتغير",
-       "يتضاعف"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "P = 1/V.",
-      "ar": "P = 1/V."
-     }
-    },
-    {
-     "q": {
-      "en": "The **tidal volume** at rest is:",
-      "ar": "**حجم النفس (Tidal volume)** في الراحة:"
-     },
-     "opts": {
-      "en": [
-       "500 ml",
-       "150 ml",
-       "1000 ml",
-       "5 L"
-      ],
-      "ar": [
-       "500 مل",
-       "150 مل",
-       "1000 مل",
-       "5 لتر"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "The anatomical dead space is about 150 ml.",
-      "ar": "الحيز الميت نحو 150 مل."
-     }
-    },
-    {
-     "q": {
-      "en": "The **anatomical dead space** is the volume of air in the:",
-      "ar": "**الحيز الميت التشريحي** هو حجم الهواء في:"
-     },
-     "opts": {
-      "en": [
-       "Conducting zone",
-       "Alveoli",
-       "Respiratory bronchioles",
-       "Pleural space"
-      ],
-      "ar": [
-       "منطقة التوصيل",
-       "الحويصلات",
-       "القصيبات التنفسية",
-       "الحيز الجنبي"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "About 150 ml; no gas exchange.",
-      "ar": "نحو 150 مل؛ لا تبادل غازات."
      }
     }
    ]
@@ -1624,83 +523,6 @@ allLectures.push({
        "ar": "ضغط الحويصلات أعلى من الجوي فـ*يخرج الهواء*"
       }
      ]
-    }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "**Inspiration** is always:",
-      "ar": "**الشهيق** دائما:"
-     },
-     "opts": {
-      "en": [
-       "Active",
-       "Passive",
-       "Forced",
-       "Involuntary only"
-      ],
-      "ar": [
-       "نشط",
-       "سلبي",
-       "قسري",
-       "لا إرادي فقط"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It requires skeletal muscle contraction.",
-      "ar": "يحتاج انقباض عضلات هيكلية."
-     }
-    },
-    {
-     "q": {
-      "en": "The muscles of **inspiration** are:",
-      "ar": "عضلات **الشهيق** هي:"
-     },
-     "opts": {
-      "en": [
-       "Diaphragm and external intercostals",
-       "Internal intercostals and abdominal muscles",
-       "Diaphragm and internal intercostals",
-       "Abdominal muscles only"
-      ],
-      "ar": [
-       "الحجاب الحاجز والوربية الخارجية",
-       "الوربية الداخلية وعضلات البطن",
-       "الحجاب والوربية الداخلية",
-       "عضلات البطن فقط"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Contraction increases chest volume.",
-      "ar": "انقباضها يزيد حجم الصدر."
-     }
-    },
-    {
-     "q": {
-      "en": "**Resting expiration** is:",
-      "ar": "**الزفير في الراحة**:"
-     },
-     "opts": {
-      "en": [
-       "Passive",
-       "Active",
-       "Always forced",
-       "Due to diaphragm contraction"
-      ],
-      "ar": [
-       "سلبي",
-       "نشط",
-       "قسري دائما",
-       "بسبب انقباض الحجاب"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Forced expiration is active.",
-      "ar": "الزفير القسري هو النشط."
-     }
     }
    ]
   },
@@ -1789,158 +611,6 @@ allLectures.push({
       "ar": "*الفرق بين ضغط الحويصلات وضغط الغشاء الجنبي*. في الراحة *يساوي ضغط الغشاء الجنبي*."
      }
     }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "At the **peak of inspiration**, the intrapleural pressure is:",
-      "ar": "عند **ذروة الشهيق** يكون ضغط الغشاء الجنبي:"
-     },
-     "opts": {
-      "en": [
-       "-7.5 cm H2O",
-       "-5 cm H2O",
-       "0 cm H2O",
-       "+1 cm H2O"
-      ],
-      "ar": [
-       "-7.5 سم ماء",
-       "-5 سم ماء",
-       "0 سم ماء",
-       "+1 سم ماء"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It is -5 at the beginning of inspiration.",
-      "ar": "وهو -5 في بداية الشهيق."
-     }
-    },
-    {
-     "q": {
-      "en": "During **inspiration**, the alveolar pressure falls to:",
-      "ar": "أثناء **الشهيق** ينخفض ضغط الحويصلات إلى:"
-     },
-     "opts": {
-      "en": [
-       "-1 cm H2O",
-       "+1 cm H2O",
-       "-7.5 cm H2O",
-       "0 cm H2O"
-      ],
-      "ar": [
-       "-1 سم ماء",
-       "+1 سم ماء",
-       "-7.5 سم ماء",
-       "0 سم ماء"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It is lower than atmospheric so air enters.",
-      "ar": "أقل من الجوي فيدخل الهواء."
-     }
-    },
-    {
-     "q": {
-      "en": "During **expiration**, the alveolar pressure becomes:",
-      "ar": "أثناء **الزفير** يصبح ضغط الحويصلات:"
-     },
-     "opts": {
-      "en": [
-       "+1 cm H2O",
-       "-1 cm H2O",
-       "-5 cm H2O",
-       "-7.5 cm H2O"
-      ],
-      "ar": [
-       "+1 سم ماء",
-       "-1 سم ماء",
-       "-5 سم ماء",
-       "-7.5 سم ماء"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Higher than atmospheric, so air leaves.",
-      "ar": "أعلى من الجوي فيخرج الهواء."
-     }
-    },
-    {
-     "q": {
-      "en": "Normal **alveolar pressure** at rest equals:",
-      "ar": "ضغط **الحويصلات** الطبيعي في الراحة يساوي:"
-     },
-     "opts": {
-      "en": [
-       "Atmospheric pressure (760 mmHg)",
-       "Intrapleural pressure",
-       "-5 cm H2O",
-       "0 mmHg"
-      ],
-      "ar": [
-       "الضغط الجوي (760 ملم زئبق)",
-       "ضغط الغشاء الجنبي",
-       "-5 سم ماء",
-       "0 ملم زئبق"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Equal to atmospheric.",
-      "ar": "يساوي الجوي."
-     }
-    },
-    {
-     "q": {
-      "en": "The **negative intrapleural pressure** does NOT:",
-      "ar": "**الضغط الجنبي السالب** لا:"
-     },
-     "opts": {
-      "en": [
-       "Increase surface tension",
-       "Help lung expansion",
-       "Help venous and lymphatic return",
-       "Determine lung elasticity"
-      ],
-      "ar": [
-       "يزيد التوتر السطحي",
-       "يساعد تمدد الرئة",
-       "يساعد الراجع الوريدي والليمفاوي",
-       "يحدد مرونة الرئة"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It also keeps the dome shape of the diaphragm.",
-      "ar": "ويحافظ على شكل القبة للحجاب."
-     }
-    },
-    {
-     "q": {
-      "en": "**Trans-pulmonary pressure** is the difference between:",
-      "ar": "**الضغط عبر الرئة** هو الفرق بين:"
-     },
-     "opts": {
-      "en": [
-       "Alveolar and pleural pressures",
-       "Atmospheric and alveolar pressures",
-       "Atmospheric and pleural pressures",
-       "Arterial and venous pressures"
-      ],
-      "ar": [
-       "ضغط الحويصلات وضغط الغشاء الجنبي",
-       "الضغط الجوي وضغط الحويصلات",
-       "الضغط الجوي وضغط الجنب",
-       "الضغط الشرياني والوريدي"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "At rest it equals the pleural pressure.",
-      "ar": "في الراحة يساوي ضغط الجنب."
-     }
-    }
    ]
   },
   {
@@ -2003,83 +673,6 @@ allLectures.push({
       "ar": "يبدأ تكوينه بعد *أسبوعين من الحياة الجنينية*. غيابه يصعّب تمدد الرئة بعد الولادة: *متلازمة الضائقة التنفسية (Hyaline membrane disease)*."
      }
     }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "**Surfactant** is secreted by:",
-      "ar": "**السيرفاكتانت** تفرزه:"
-     },
-     "opts": {
-      "en": [
-       "Type II alveolar cells",
-       "Type I alveolar cells",
-       "Goblet cells",
-       "Macrophages"
-      ],
-      "ar": [
-       "خلايا الحويصلات النوع الثاني",
-       "خلايا الحويصلات النوع الأول",
-       "الخلايا الكأسية",
-       "البلعميات"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Complex of phospholipid, apoprotein and Ca2+.",
-      "ar": "مركب من فوسفوليبيد وأبوبروتين وكالسيوم."
-     }
-    },
-    {
-     "q": {
-      "en": "**Surfactant** functions include all of the following EXCEPT:",
-      "ar": "وظائف **السيرفاكتانت** تشمل كل ما يلي ماعدا:"
-     },
-     "opts": {
-      "en": [
-       "Increasing surface tension",
-       "Reducing work of breathing",
-       "Preventing alveolar collapse",
-       "Preventing transudation of fluid into alveoli"
-      ],
-      "ar": [
-       "زيادة التوتر السطحي",
-       "تقليل شغل التنفس",
-       "منع انهيار الحويصلات",
-       "منع ترشح السائل للحويصلات"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It lowers surface tension.",
-      "ar": "يقلل التوتر السطحي."
-     }
-    },
-    {
-     "q": {
-      "en": "Absence of surfactant in newborns causes:",
-      "ar": "غياب السيرفاكتانت في المواليد يسبب:"
-     },
-     "opts": {
-      "en": [
-       "Respiratory distress syndrome",
-       "Asthma",
-       "Cyanide poisoning",
-       "Pneumonia"
-      ],
-      "ar": [
-       "Respiratory distress syndrome",
-       "Asthma",
-       "Cyanide poisoning",
-       "Pneumonia"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Also called hyaline membrane disease.",
-      "ar": "ويسمى Hyaline membrane disease."
-     }
-    }
    ]
   },
   {
@@ -2137,108 +730,6 @@ allLectures.push({
       "ar": "• *الثلث السفلي للجسر*.<br>• يرسل إشارات للمجموعة الظهرية *لتأخير إيقاف* الشهيق.<br>• يعمل مع pneumotaxic في التحكم في *عمق* الشهيق."
      }
     }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "The **inspiratory center** is the:",
-      "ar": "**مركز الشهيق** هو:"
-     },
-     "opts": {
-      "en": [
-       "Dorsal respiratory group",
-       "Ventral respiratory group",
-       "Pneumotaxic center",
-       "Apneustic center"
-      ],
-      "ar": [
-       "المجموعة التنفسية الظهرية",
-       "المجموعة التنفسية البطنية",
-       "Pneumotaxic center",
-       "Apneustic center"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Made of I neurons; generates the basic rhythm.",
-      "ar": "من خلايا I؛ تولد الإيقاع الأساسي."
-     }
-    },
-    {
-     "q": {
-      "en": "The **ventral respiratory group** is responsible for:",
-      "ar": "**المجموعة البطنية** مسؤولة عن:"
-     },
-     "opts": {
-      "en": [
-       "Forced expiration (overdrive)",
-       "Quiet breathing",
-       "Basic rhythm",
-       "Switching off inspiration"
-      ],
-      "ar": [
-       "الزفير القسري (آلية احتياطية)",
-       "التنفس الهادئ",
-       "الإيقاع الأساسي",
-       "إيقاف الشهيق"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It has no role in quiet respiration.",
-      "ar": "لا دور لها في التنفس الهادئ."
-     }
-    },
-    {
-     "q": {
-      "en": "The **pneumotaxic center** is located in the:",
-      "ar": "**Pneumotaxic center** يوجد في:"
-     },
-     "opts": {
-      "en": [
-       "Upper pons",
-       "Lower pons",
-       "Dorsal medulla",
-       "Ventral medulla"
-      ],
-      "ar": [
-       "الجسر العلوي",
-       "الجسر السفلي",
-       "ظهر النخاع",
-       "بطن النخاع"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It controls the switch-off point of inspiration.",
-      "ar": "يتحكم في نقطة إيقاف الشهيق."
-     }
-    },
-    {
-     "q": {
-      "en": "The center that **delays the switch off of inspiration** is the:",
-      "ar": "المركز الذي **يؤخر إيقاف الشهيق** هو:"
-     },
-     "opts": {
-      "en": [
-       "Apneustic center",
-       "Pneumotaxic center",
-       "Ventral respiratory group",
-       "Vasomotor center"
-      ],
-      "ar": [
-       "Apneustic center",
-       "Pneumotaxic center",
-       "المجموعة البطنية",
-       "المركز الحركي الوعائي"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Located in the lower third of the pons.",
-      "ar": "في الثلث السفلي من الجسر."
-     }
-    }
    ]
   },
   {
@@ -2275,83 +766,6 @@ allLectures.push({
      "val2": {
       "en": "• In *carotid and aortic bodies*.<br>• Stimulated by: *low PaO2 (hypoxemia)*, *low pH (acidosis)*, *high PaCO2 (hypercapnia)*, *low blood flow* through the receptors.<br>• Very sensitive to *drop in PaO2* compared to rise in PaCO2.",
       "ar": "• في *الجسم السباتي والأورطي*.<br>• تتنبه بـ: *نقص PaO2 (Hypoxemia)* و*نقص pH (Acidosis)* و*زيادة PaCO2 (Hypercapnia)* و*قلة تدفق الدم* عبر المستقبلات.<br>• شديدة الحساسية *لنقص PaO2* مقارنة بزيادة PaCO2."
-     }
-    }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "The **most potent stimulus** of the central chemoreceptors is:",
-      "ar": "**أقوى منبه** للمستقبلات الكيميائية المركزية هو:"
-     },
-     "opts": {
-      "en": [
-       "H+ concentration in CSF",
-       "Low PaO2",
-       "Low blood flow",
-       "Low blood pressure"
-      ],
-      "ar": [
-       "تركيز H+ في السائل المخي الشوكي",
-       "نقص PaO2",
-       "قلة تدفق الدم",
-       "نقص الضغط"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "CO2 crosses the blood brain barrier and forms H+.",
-      "ar": "CO2 يعبر الحاجز ويكوّن H+."
-     }
-    },
-    {
-     "q": {
-      "en": "**Peripheral chemoreceptors** are located in the:",
-      "ar": "**Peripheral chemoreceptors** توجد في:"
-     },
-     "opts": {
-      "en": [
-       "Carotid and aortic bodies",
-       "Medulla",
-       "Pons",
-       "Alveoli"
-      ],
-      "ar": [
-       "الجسم السباتي والأورطي",
-       "النخاع",
-       "الجسر",
-       "الحويصلات"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Central ones are in the medulla.",
-      "ar": "المركزية في النخاع."
-     }
-    },
-    {
-     "q": {
-      "en": "The peripheral chemoreceptors are most sensitive to:",
-      "ar": "المستقبلات الكيميائية الطرفية أكثر حساسية لـ:"
-     },
-     "opts": {
-      "en": [
-       "Drop in PaO2",
-       "Rise in PaCO2",
-       "Rise in pH",
-       "Rise in PaO2"
-      ],
-      "ar": [
-       "نقص PaO2",
-       "زيادة PaCO2",
-       "زيادة pH",
-       "زيادة PaO2"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Hypoxemia.",
-      "ar": "Hypoxemia."
      }
     }
    ]
@@ -2417,158 +831,6 @@ allLectures.push({
       "ar": "الأنسجة *لا تستطيع استخدام O2* رغم وصوله بكمية كافية. الأسباب: التسمم بـ*السيانيد* (يثبط *cytochrome oxidase*) والتسمم بالكحول والمخدرات (نقص الإنزيمات الخلوية)."
      }
     }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "**Hypoxia** means O2 lack in the:",
-      "ar": "**Hypoxia** تعني نقص O2 في:"
-     },
-     "opts": {
-      "en": [
-       "Tissues",
-       "Blood",
-       "Alveoli",
-       "Atmosphere"
-      ],
-      "ar": [
-       "الأنسجة",
-       "الدم",
-       "الحويصلات",
-       "الجو"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "O2 lack in the blood is hypoxemia.",
-      "ar": "نقص O2 في الدم هو hypoxemia."
-     }
-    },
-    {
-     "q": {
-      "en": "**Pneumonia** causes:",
-      "ar": "**الالتهاب الرئوي** يسبب:"
-     },
-     "opts": {
-      "en": [
-       "Hypoxic hypoxia",
-       "Anemic hypoxia",
-       "Stagnant hypoxia",
-       "Histotoxic hypoxia"
-      ],
-      "ar": [
-       "Hypoxic hypoxia",
-       "Anemic hypoxia",
-       "Stagnant hypoxia",
-       "Histotoxic hypoxia"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Not enough O2 gets into the alveoli.",
-      "ar": "لا يصل O2 كافي للحويصلات."
-     }
-    },
-    {
-     "q": {
-      "en": "**Carbon monoxide poisoning** causes:",
-      "ar": "**التسمم بأول أكسيد الكربون** يسبب:"
-     },
-     "opts": {
-      "en": [
-       "Anemic hypoxia",
-       "Hypoxic hypoxia",
-       "Stagnant hypoxia",
-       "Histotoxic hypoxia"
-      ],
-      "ar": [
-       "Anemic hypoxia",
-       "Hypoxic hypoxia",
-       "Stagnant hypoxia",
-       "Histotoxic hypoxia"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Abnormal hemoglobin cannot carry O2.",
-      "ar": "الهيموجلوبين لا يحمل O2."
-     }
-    },
-    {
-     "q": {
-      "en": "**Congestive heart failure** causes:",
-      "ar": "**فشل القلب الاحتقاني** يسبب:"
-     },
-     "opts": {
-      "en": [
-       "Stagnant hypoxia",
-       "Anemic hypoxia",
-       "Hypoxic hypoxia",
-       "Histotoxic hypoxia"
-      ],
-      "ar": [
-       "Stagnant hypoxia",
-       "Anemic hypoxia",
-       "Hypoxic hypoxia",
-       "Histotoxic hypoxia"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Not enough blood flow to tissues.",
-      "ar": "تدفق الدم للأنسجة غير كاف."
-     }
-    },
-    {
-     "q": {
-      "en": "**Cyanide poisoning** causes:",
-      "ar": "**التسمم بالسيانيد** يسبب:"
-     },
-     "opts": {
-      "en": [
-       "Histotoxic hypoxia",
-       "Anemic hypoxia",
-       "Stagnant hypoxia",
-       "Hypoxic hypoxia"
-      ],
-      "ar": [
-       "Histotoxic hypoxia",
-       "Anemic hypoxia",
-       "Stagnant hypoxia",
-       "Hypoxic hypoxia"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It inhibits cytochrome oxidase.",
-      "ar": "يثبط cytochrome oxidase."
-     }
-    },
-    {
-     "q": {
-      "en": "**Methemoglobin** is formed by oxidation of:",
-      "ar": "**Methemoglobin** يتكون بأكسدة:"
-     },
-     "opts": {
-      "en": [
-       "Ferrous to ferric heme",
-       "Ferric to ferrous heme",
-       "Globin chains",
-       "Oxygen"
-      ],
-      "ar": [
-       "الحديدوز إلى حديديك",
-       "الحديديك إلى حديدوز",
-       "سلاسل الجلوبين",
-       "الأكسجين"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "Caused by nitrates or chlorates.",
-      "ar": "بسبب النيترات أو الكلورات."
-     }
-    }
    ]
   },
   {
@@ -2609,34 +871,884 @@ allLectures.push({
       }
      ]
     }
-   ],
-   "questions": [
-    {
-     "q": {
-      "en": "**Cyanosis** is:",
-      "ar": "**Cyanosis** هي:"
-     },
-     "opts": {
-      "en": [
-       "Blue coloration of skin and mucous membranes",
-       "Red coloration of skin",
-       "Yellow coloration of skin",
-       "Pale skin"
-      ],
-      "ar": [
-       "لون أزرق للجلد والأغشية المخاطية",
-       "لون أحمر للجلد",
-       "لون أصفر للجلد",
-       "شحوب الجلد"
-      ]
-     },
-     "correct": 0,
-     "hint": {
-      "en": "It can be central or peripheral.",
-      "ar": "قد تكون مركزية أو طرفية."
-     }
-    }
    ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": {
+    "en": "The **aim of respiration** is to:",
+    "ar": "**هدف التنفس** هو:"
+   },
+   "opts": {
+    "en": [
+     "Deliver O2 to tissues and remove CO2",
+     "Deliver CO2 to tissues",
+     "Produce O2",
+     "Remove O2 from the blood"
+    ],
+    "ar": [
+     "توصيل O2 للأنسجة والتخلص من CO2",
+     "توصيل CO2 للأنسجة",
+     "إنتاج O2",
+     "إزالة O2 من الدم"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Two aims: deliver O2, remove CO2.",
+    "ar": "هدفان: توصيل O2 والتخلص من CO2."
+   }
+  },
+  {
+   "q": {
+    "en": "**Internal respiration** is gas exchange between:",
+    "ar": "**التنفس الداخلي** هو تبادل الغازات بين:"
+   },
+   "opts": {
+    "en": [
+     "Blood vessels and cells",
+     "Atmosphere and lung",
+     "Alveoli and blood vessels only",
+     "Lung and chest wall"
+    ],
+    "ar": [
+     "الأوعية الدموية والخلايا",
+     "الجو والرئة",
+     "الحويصلات والأوعية فقط",
+     "الرئة وجدار الصدر"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "External respiration is between atmosphere and lung.",
+    "ar": "الخارجي بين الجو والرئة."
+   }
+  },
+  {
+   "q": {
+    "en": "The **conducting zone** does NOT:",
+    "ar": "**منطقة التوصيل** لا:"
+   },
+   "opts": {
+    "en": [
+     "Perform gas exchange",
+     "Warm the inspired air",
+     "Filter the inspired air",
+     "Help in phonation"
+    ],
+    "ar": [
+     "تقوم بتبادل الغازات",
+     "تسخن الهواء",
+     "تفلتر الهواء",
+     "تساعد في الكلام"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Gas exchange occurs in the respiratory zone.",
+    "ar": "التبادل في منطقة التبادل."
+   }
+  },
+  {
+   "q": {
+    "en": "**Gas exchange** takes place in the:",
+    "ar": "**تبادل الغازات** يحدث في:"
+   },
+   "opts": {
+    "en": [
+     "Respiratory bronchioles and alveolar sacs",
+     "Trachea",
+     "Larynx",
+     "Bronchi"
+    ],
+    "ar": [
+     "القصيبات التنفسية والأكياس الحويصلية",
+     "القصبة الهوائية",
+     "الحنجرة",
+     "الشعب الهوائية"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Respiratory zone.",
+    "ar": "منطقة التبادل."
+   }
+  },
+  {
+   "q": {
+    "en": "**Pulmonary ventilation** is:",
+    "ar": "**التهوية الرئوية** هي:"
+   },
+   "opts": {
+    "en": [
+     "Mechanical inflow and outflow of air between atmosphere and alveoli",
+     "Gas exchange between alveoli and blood",
+     "Transport of gases in blood",
+     "Exchange between blood and cells"
+    ],
+    "ar": [
+     "دخول وخروج الهواء ميكانيكيا بين الجو والحويصلات",
+     "تبادل الغازات بين الحويصلات والدم",
+     "نقل الغازات في الدم",
+     "التبادل بين الدم والخلايا"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It is the first step of respiration.",
+    "ar": "هي الخطوة الأولى للتنفس."
+   }
+  },
+  {
+   "q": {
+    "en": "The **normal respiratory rate** is:",
+    "ar": "**معدل التنفس الطبيعي**:"
+   },
+   "opts": {
+    "en": [
+     "12 to 18 per minute",
+     "30 to 40 per minute",
+     "5 to 8 per minute",
+     "70 per minute"
+    ],
+    "ar": [
+     "12 إلى 18 في الدقيقة",
+     "30 إلى 40 في الدقيقة",
+     "5 إلى 8 في الدقيقة",
+     "70 في الدقيقة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Normal resting rate.",
+    "ar": "المعدل الطبيعي في الراحة."
+   }
+  },
+  {
+   "q": {
+    "en": "According to **Boyle's law**, when the volume of a chamber increases, its pressure:",
+    "ar": "حسب **قانون بويل**، عندما يزيد حجم الحيز فإن ضغطه:"
+   },
+   "opts": {
+    "en": [
+     "Decreases",
+     "Increases",
+     "Does not change",
+     "Doubles"
+    ],
+    "ar": [
+     "يقل",
+     "يزيد",
+     "لا يتغير",
+     "يتضاعف"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "P = 1/V.",
+    "ar": "P = 1/V."
+   }
+  },
+  {
+   "q": {
+    "en": "The **tidal volume** at rest is:",
+    "ar": "**حجم النفس (Tidal volume)** في الراحة:"
+   },
+   "opts": {
+    "en": [
+     "500 ml",
+     "150 ml",
+     "1000 ml",
+     "5 L"
+    ],
+    "ar": [
+     "500 مل",
+     "150 مل",
+     "1000 مل",
+     "5 لتر"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "The anatomical dead space is about 150 ml.",
+    "ar": "الحيز الميت نحو 150 مل."
+   }
+  },
+  {
+   "q": {
+    "en": "The **anatomical dead space** is the volume of air in the:",
+    "ar": "**الحيز الميت التشريحي** هو حجم الهواء في:"
+   },
+   "opts": {
+    "en": [
+     "Conducting zone",
+     "Alveoli",
+     "Respiratory bronchioles",
+     "Pleural space"
+    ],
+    "ar": [
+     "منطقة التوصيل",
+     "الحويصلات",
+     "القصيبات التنفسية",
+     "الحيز الجنبي"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "About 150 ml; no gas exchange.",
+    "ar": "نحو 150 مل؛ لا تبادل غازات."
+   }
+  },
+  {
+   "q": {
+    "en": "**Inspiration** is always:",
+    "ar": "**الشهيق** دائما:"
+   },
+   "opts": {
+    "en": [
+     "Active",
+     "Passive",
+     "Forced",
+     "Involuntary only"
+    ],
+    "ar": [
+     "نشط",
+     "سلبي",
+     "قسري",
+     "لا إرادي فقط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It requires skeletal muscle contraction.",
+    "ar": "يحتاج انقباض عضلات هيكلية."
+   }
+  },
+  {
+   "q": {
+    "en": "The muscles of **inspiration** are:",
+    "ar": "عضلات **الشهيق** هي:"
+   },
+   "opts": {
+    "en": [
+     "Diaphragm and external intercostals",
+     "Internal intercostals and abdominal muscles",
+     "Diaphragm and internal intercostals",
+     "Abdominal muscles only"
+    ],
+    "ar": [
+     "الحجاب الحاجز والوربية الخارجية",
+     "الوربية الداخلية وعضلات البطن",
+     "الحجاب والوربية الداخلية",
+     "عضلات البطن فقط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Contraction increases chest volume.",
+    "ar": "انقباضها يزيد حجم الصدر."
+   }
+  },
+  {
+   "q": {
+    "en": "**Resting expiration** is:",
+    "ar": "**الزفير في الراحة**:"
+   },
+   "opts": {
+    "en": [
+     "Passive",
+     "Active",
+     "Always forced",
+     "Due to diaphragm contraction"
+    ],
+    "ar": [
+     "سلبي",
+     "نشط",
+     "قسري دائما",
+     "بسبب انقباض الحجاب"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Forced expiration is active.",
+    "ar": "الزفير القسري هو النشط."
+   }
+  },
+  {
+   "q": {
+    "en": "At the **peak of inspiration**, the intrapleural pressure is:",
+    "ar": "عند **ذروة الشهيق** يكون ضغط الغشاء الجنبي:"
+   },
+   "opts": {
+    "en": [
+     "-7.5 cm H2O",
+     "-5 cm H2O",
+     "0 cm H2O",
+     "+1 cm H2O"
+    ],
+    "ar": [
+     "-7.5 سم ماء",
+     "-5 سم ماء",
+     "0 سم ماء",
+     "+1 سم ماء"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It is -5 at the beginning of inspiration.",
+    "ar": "وهو -5 في بداية الشهيق."
+   }
+  },
+  {
+   "q": {
+    "en": "During **inspiration**, the alveolar pressure falls to:",
+    "ar": "أثناء **الشهيق** ينخفض ضغط الحويصلات إلى:"
+   },
+   "opts": {
+    "en": [
+     "-1 cm H2O",
+     "+1 cm H2O",
+     "-7.5 cm H2O",
+     "0 cm H2O"
+    ],
+    "ar": [
+     "-1 سم ماء",
+     "+1 سم ماء",
+     "-7.5 سم ماء",
+     "0 سم ماء"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It is lower than atmospheric so air enters.",
+    "ar": "أقل من الجوي فيدخل الهواء."
+   }
+  },
+  {
+   "q": {
+    "en": "During **expiration**, the alveolar pressure becomes:",
+    "ar": "أثناء **الزفير** يصبح ضغط الحويصلات:"
+   },
+   "opts": {
+    "en": [
+     "+1 cm H2O",
+     "-1 cm H2O",
+     "-5 cm H2O",
+     "-7.5 cm H2O"
+    ],
+    "ar": [
+     "+1 سم ماء",
+     "-1 سم ماء",
+     "-5 سم ماء",
+     "-7.5 سم ماء"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Higher than atmospheric, so air leaves.",
+    "ar": "أعلى من الجوي فيخرج الهواء."
+   }
+  },
+  {
+   "q": {
+    "en": "Normal **alveolar pressure** at rest equals:",
+    "ar": "ضغط **الحويصلات** الطبيعي في الراحة يساوي:"
+   },
+   "opts": {
+    "en": [
+     "Atmospheric pressure (760 mmHg)",
+     "Intrapleural pressure",
+     "-5 cm H2O",
+     "0 mmHg"
+    ],
+    "ar": [
+     "الضغط الجوي (760 ملم زئبق)",
+     "ضغط الغشاء الجنبي",
+     "-5 سم ماء",
+     "0 ملم زئبق"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Equal to atmospheric.",
+    "ar": "يساوي الجوي."
+   }
+  },
+  {
+   "q": {
+    "en": "The **negative intrapleural pressure** does NOT:",
+    "ar": "**الضغط الجنبي السالب** لا:"
+   },
+   "opts": {
+    "en": [
+     "Increase surface tension",
+     "Help lung expansion",
+     "Help venous and lymphatic return",
+     "Determine lung elasticity"
+    ],
+    "ar": [
+     "يزيد التوتر السطحي",
+     "يساعد تمدد الرئة",
+     "يساعد الراجع الوريدي والليمفاوي",
+     "يحدد مرونة الرئة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It also keeps the dome shape of the diaphragm.",
+    "ar": "ويحافظ على شكل القبة للحجاب."
+   }
+  },
+  {
+   "q": {
+    "en": "**Trans-pulmonary pressure** is the difference between:",
+    "ar": "**الضغط عبر الرئة** هو الفرق بين:"
+   },
+   "opts": {
+    "en": [
+     "Alveolar and pleural pressures",
+     "Atmospheric and alveolar pressures",
+     "Atmospheric and pleural pressures",
+     "Arterial and venous pressures"
+    ],
+    "ar": [
+     "ضغط الحويصلات وضغط الغشاء الجنبي",
+     "الضغط الجوي وضغط الحويصلات",
+     "الضغط الجوي وضغط الجنب",
+     "الضغط الشرياني والوريدي"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "At rest it equals the pleural pressure.",
+    "ar": "في الراحة يساوي ضغط الجنب."
+   }
+  },
+  {
+   "q": {
+    "en": "**Surfactant** is secreted by:",
+    "ar": "**السيرفاكتانت** تفرزه:"
+   },
+   "opts": {
+    "en": [
+     "Type II alveolar cells",
+     "Type I alveolar cells",
+     "Goblet cells",
+     "Macrophages"
+    ],
+    "ar": [
+     "خلايا الحويصلات النوع الثاني",
+     "خلايا الحويصلات النوع الأول",
+     "الخلايا الكأسية",
+     "البلعميات"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Complex of phospholipid, apoprotein and Ca2+.",
+    "ar": "مركب من فوسفوليبيد وأبوبروتين وكالسيوم."
+   }
+  },
+  {
+   "q": {
+    "en": "**Surfactant** functions include all of the following EXCEPT:",
+    "ar": "وظائف **السيرفاكتانت** تشمل كل ما يلي ماعدا:"
+   },
+   "opts": {
+    "en": [
+     "Increasing surface tension",
+     "Reducing work of breathing",
+     "Preventing alveolar collapse",
+     "Preventing transudation of fluid into alveoli"
+    ],
+    "ar": [
+     "زيادة التوتر السطحي",
+     "تقليل شغل التنفس",
+     "منع انهيار الحويصلات",
+     "منع ترشح السائل للحويصلات"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It lowers surface tension.",
+    "ar": "يقلل التوتر السطحي."
+   }
+  },
+  {
+   "q": {
+    "en": "Absence of surfactant in newborns causes:",
+    "ar": "غياب السيرفاكتانت في المواليد يسبب:"
+   },
+   "opts": {
+    "en": [
+     "Respiratory distress syndrome",
+     "Asthma",
+     "Cyanide poisoning",
+     "Pneumonia"
+    ],
+    "ar": [
+     "Respiratory distress syndrome",
+     "Asthma",
+     "Cyanide poisoning",
+     "Pneumonia"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Also called hyaline membrane disease.",
+    "ar": "ويسمى Hyaline membrane disease."
+   }
+  },
+  {
+   "q": {
+    "en": "The **inspiratory center** is the:",
+    "ar": "**مركز الشهيق** هو:"
+   },
+   "opts": {
+    "en": [
+     "Dorsal respiratory group",
+     "Ventral respiratory group",
+     "Pneumotaxic center",
+     "Apneustic center"
+    ],
+    "ar": [
+     "المجموعة التنفسية الظهرية",
+     "المجموعة التنفسية البطنية",
+     "Pneumotaxic center",
+     "Apneustic center"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Made of I neurons; generates the basic rhythm.",
+    "ar": "من خلايا I؛ تولد الإيقاع الأساسي."
+   }
+  },
+  {
+   "q": {
+    "en": "The **ventral respiratory group** is responsible for:",
+    "ar": "**المجموعة البطنية** مسؤولة عن:"
+   },
+   "opts": {
+    "en": [
+     "Forced expiration (overdrive)",
+     "Quiet breathing",
+     "Basic rhythm",
+     "Switching off inspiration"
+    ],
+    "ar": [
+     "الزفير القسري (آلية احتياطية)",
+     "التنفس الهادئ",
+     "الإيقاع الأساسي",
+     "إيقاف الشهيق"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It has no role in quiet respiration.",
+    "ar": "لا دور لها في التنفس الهادئ."
+   }
+  },
+  {
+   "q": {
+    "en": "The **pneumotaxic center** is located in the:",
+    "ar": "**Pneumotaxic center** يوجد في:"
+   },
+   "opts": {
+    "en": [
+     "Upper pons",
+     "Lower pons",
+     "Dorsal medulla",
+     "Ventral medulla"
+    ],
+    "ar": [
+     "الجسر العلوي",
+     "الجسر السفلي",
+     "ظهر النخاع",
+     "بطن النخاع"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It controls the switch-off point of inspiration.",
+    "ar": "يتحكم في نقطة إيقاف الشهيق."
+   }
+  },
+  {
+   "q": {
+    "en": "The center that **delays the switch off of inspiration** is the:",
+    "ar": "المركز الذي **يؤخر إيقاف الشهيق** هو:"
+   },
+   "opts": {
+    "en": [
+     "Apneustic center",
+     "Pneumotaxic center",
+     "Ventral respiratory group",
+     "Vasomotor center"
+    ],
+    "ar": [
+     "Apneustic center",
+     "Pneumotaxic center",
+     "المجموعة البطنية",
+     "المركز الحركي الوعائي"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Located in the lower third of the pons.",
+    "ar": "في الثلث السفلي من الجسر."
+   }
+  },
+  {
+   "q": {
+    "en": "The **most potent stimulus** of the central chemoreceptors is:",
+    "ar": "**أقوى منبه** للمستقبلات الكيميائية المركزية هو:"
+   },
+   "opts": {
+    "en": [
+     "H+ concentration in CSF",
+     "Low PaO2",
+     "Low blood flow",
+     "Low blood pressure"
+    ],
+    "ar": [
+     "تركيز H+ في السائل المخي الشوكي",
+     "نقص PaO2",
+     "قلة تدفق الدم",
+     "نقص الضغط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "CO2 crosses the blood brain barrier and forms H+.",
+    "ar": "CO2 يعبر الحاجز ويكوّن H+."
+   }
+  },
+  {
+   "q": {
+    "en": "**Peripheral chemoreceptors** are located in the:",
+    "ar": "**Peripheral chemoreceptors** توجد في:"
+   },
+   "opts": {
+    "en": [
+     "Carotid and aortic bodies",
+     "Medulla",
+     "Pons",
+     "Alveoli"
+    ],
+    "ar": [
+     "الجسم السباتي والأورطي",
+     "النخاع",
+     "الجسر",
+     "الحويصلات"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Central ones are in the medulla.",
+    "ar": "المركزية في النخاع."
+   }
+  },
+  {
+   "q": {
+    "en": "The peripheral chemoreceptors are most sensitive to:",
+    "ar": "المستقبلات الكيميائية الطرفية أكثر حساسية لـ:"
+   },
+   "opts": {
+    "en": [
+     "Drop in PaO2",
+     "Rise in PaCO2",
+     "Rise in pH",
+     "Rise in PaO2"
+    ],
+    "ar": [
+     "نقص PaO2",
+     "زيادة PaCO2",
+     "زيادة pH",
+     "زيادة PaO2"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Hypoxemia.",
+    "ar": "Hypoxemia."
+   }
+  },
+  {
+   "q": {
+    "en": "**Hypoxia** means O2 lack in the:",
+    "ar": "**Hypoxia** تعني نقص O2 في:"
+   },
+   "opts": {
+    "en": [
+     "Tissues",
+     "Blood",
+     "Alveoli",
+     "Atmosphere"
+    ],
+    "ar": [
+     "الأنسجة",
+     "الدم",
+     "الحويصلات",
+     "الجو"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "O2 lack in the blood is hypoxemia.",
+    "ar": "نقص O2 في الدم هو hypoxemia."
+   }
+  },
+  {
+   "q": {
+    "en": "**Pneumonia** causes:",
+    "ar": "**الالتهاب الرئوي** يسبب:"
+   },
+   "opts": {
+    "en": [
+     "Hypoxic hypoxia",
+     "Anemic hypoxia",
+     "Stagnant hypoxia",
+     "Histotoxic hypoxia"
+    ],
+    "ar": [
+     "Hypoxic hypoxia",
+     "Anemic hypoxia",
+     "Stagnant hypoxia",
+     "Histotoxic hypoxia"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Not enough O2 gets into the alveoli.",
+    "ar": "لا يصل O2 كافي للحويصلات."
+   }
+  },
+  {
+   "q": {
+    "en": "**Carbon monoxide poisoning** causes:",
+    "ar": "**التسمم بأول أكسيد الكربون** يسبب:"
+   },
+   "opts": {
+    "en": [
+     "Anemic hypoxia",
+     "Hypoxic hypoxia",
+     "Stagnant hypoxia",
+     "Histotoxic hypoxia"
+    ],
+    "ar": [
+     "Anemic hypoxia",
+     "Hypoxic hypoxia",
+     "Stagnant hypoxia",
+     "Histotoxic hypoxia"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Abnormal hemoglobin cannot carry O2.",
+    "ar": "الهيموجلوبين لا يحمل O2."
+   }
+  },
+  {
+   "q": {
+    "en": "**Congestive heart failure** causes:",
+    "ar": "**فشل القلب الاحتقاني** يسبب:"
+   },
+   "opts": {
+    "en": [
+     "Stagnant hypoxia",
+     "Anemic hypoxia",
+     "Hypoxic hypoxia",
+     "Histotoxic hypoxia"
+    ],
+    "ar": [
+     "Stagnant hypoxia",
+     "Anemic hypoxia",
+     "Hypoxic hypoxia",
+     "Histotoxic hypoxia"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Not enough blood flow to tissues.",
+    "ar": "تدفق الدم للأنسجة غير كاف."
+   }
+  },
+  {
+   "q": {
+    "en": "**Cyanide poisoning** causes:",
+    "ar": "**التسمم بالسيانيد** يسبب:"
+   },
+   "opts": {
+    "en": [
+     "Histotoxic hypoxia",
+     "Anemic hypoxia",
+     "Stagnant hypoxia",
+     "Hypoxic hypoxia"
+    ],
+    "ar": [
+     "Histotoxic hypoxia",
+     "Anemic hypoxia",
+     "Stagnant hypoxia",
+     "Hypoxic hypoxia"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It inhibits cytochrome oxidase.",
+    "ar": "يثبط cytochrome oxidase."
+   }
+  },
+  {
+   "q": {
+    "en": "**Methemoglobin** is formed by oxidation of:",
+    "ar": "**Methemoglobin** يتكون بأكسدة:"
+   },
+   "opts": {
+    "en": [
+     "Ferrous to ferric heme",
+     "Ferric to ferrous heme",
+     "Globin chains",
+     "Oxygen"
+    ],
+    "ar": [
+     "الحديدوز إلى حديديك",
+     "الحديديك إلى حديدوز",
+     "سلاسل الجلوبين",
+     "الأكسجين"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Caused by nitrates or chlorates.",
+    "ar": "بسبب النيترات أو الكلورات."
+   }
+  },
+  {
+   "q": {
+    "en": "**Cyanosis** is:",
+    "ar": "**Cyanosis** هي:"
+   },
+   "opts": {
+    "en": [
+     "Blue coloration of skin and mucous membranes",
+     "Red coloration of skin",
+     "Yellow coloration of skin",
+     "Pale skin"
+    ],
+    "ar": [
+     "لون أزرق للجلد والأغشية المخاطية",
+     "لون أحمر للجلد",
+     "لون أصفر للجلد",
+     "شحوب الجلد"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "It can be central or peripheral.",
+    "ar": "قد تكون مركزية أو طرفية."
+   }
   }
  ],
  "essay": [

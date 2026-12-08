@@ -1111,3 +1111,95 @@ body {
 
 /* Key phrase in the question text (** ** in data) */
 .hl-correct { color: #7C3AED; font-weight: 900; }
+
+/* ==========================================================================
+   Lecture menu + terms screen
+   ========================================================================== */
+#menu-grid { margin: 0 auto; padding-top: 6px; }
+
+#terms-screen .terms-toolbar,
+#terms-screen .terms-card { max-width: 720px; margin-left: auto; margin-right: auto; }
+
+.terms-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.term-search {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+    background: var(--card-surface);
+    border: 3px solid var(--border-color);
+    border-bottom: 6px solid var(--border-depth);
+    border-radius: 18px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-dark);
+    outline: none;
+    font-family: inherit;
+}
+
+.term-search::placeholder { color: #B5B5B5; font-weight: 700; }
+.term-search:focus { border-color: var(--duo-blue); border-bottom-color: var(--duo-blue-dark); }
+
+.terms-count {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+.terms-card {
+    background: var(--card-surface);
+    border: 3px solid var(--border-color);
+    border-bottom: 6px solid var(--border-depth);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.terms-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.terms-table thead th {
+    background: var(--duo-blue);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 800;
+    text-align: start;
+    padding: 13px 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.terms-table thead th:first-child,
+.terms-table td:first-child { width: 52%; }
+
+.terms-table thead th:last-child,
+.terms-table td:last-child { width: 48%; }
+
+.terms-table td {
+    padding: 12px 14px;
+    border-top: 2px solid #F1F1F1;
+    vertical-align: top;
+    line-height: 1.5;
+}
+
+.terms-table tbody tr:first-child td { border-top: none; }
+.terms-table tbody tr:nth-child(even) { background: #FAFAFA; }
+
+.term-en { font-size: 14px; font-weight: 800; color: var(--text-dark); }
+
+.term-ar {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--duo-blue-dark);
+    font-family: 'Almarai', 'Poppins', sans-serif;
+    direction: rtl;
+    text-align: start;
+}
