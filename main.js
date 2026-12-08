@@ -10,6 +10,7 @@ let activeQuestionSet = [];
 let currentRoundQuestions = [];
 let currentIndex = 0;
 let currentRound = 1;
+let quizSource = [];
 
 const uiStrings = {
     ar: {
@@ -24,6 +25,9 @@ const uiStrings = {
         termsUnit: "مصطلح",
         partsUnit: "جزء",
         qUnit: "سؤال",
+        termQBt: "أسئلة المصطلحات",
+        partQBt: "أسئلة الأجزاء",
+        essayQBt: "الأسئلة المقالية",
         essayBlockTitle: "إجابات الأسئلة المقالية",
         modelAnswer: "الإجابة النموذجية",
         tapReveal: "اضغط لإظهار الإجابة",
@@ -57,6 +61,9 @@ const uiStrings = {
         termsUnit: "terms",
         partsUnit: "parts",
         qUnit: "questions",
+        termQBt: "Term questions",
+        partQBt: "Part questions",
+        essayQBt: "Written questions",
         essayBlockTitle: "Written Essay - Model Answers",
         modelAnswer: "Model Answer",
         tapReveal: "Tap to reveal",
@@ -115,6 +122,10 @@ function toggleLanguage() {
         renderMenu();
     } else if (activeId === 'terms-screen') {
         renderTerms();
+    } else if (activeId === 'qmenu-screen') {
+        renderQuestionsMenu();
+    } else if (activeId === 'essay-screen') {
+        renderEssay();
     } else if (activeId === 'revision-screen') {
         renderRevision();
     } else if (activeId === 'quiz-screen') {
@@ -146,6 +157,12 @@ window.addEventListener('popstate', (event) => {
     } else if (screen === 'terms-screen' && currentLecData) {
         navigateToScreen('terms-screen', false);
         renderTerms();
+    } else if (screen === 'qmenu-screen' && currentLecData) {
+        navigateToScreen('qmenu-screen', false);
+        renderQuestionsMenu();
+    } else if (screen === 'essay-screen' && currentLecData) {
+        navigateToScreen('essay-screen', false);
+        renderEssay();
     } else if (screen === 'menu-screen' && currentLecData) {
         navigateToScreen('menu-screen', false);
         renderMenu();
@@ -230,7 +247,7 @@ function renderMenu() {
     grid.innerHTML = '';
     grid.appendChild(createModeCard(S.termsBtn, `${currentLecData.terms.length} ${S.termsUnit}`, TERMS_ICON, 'duo-card-blue', `openTerms('${currentLecData.id}')`));
     grid.appendChild(createModeCard(S.revBtn, `${currentLecData.revision.length} ${S.partsUnit}`, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
-    grid.appendChild(createModeCard(S.solveBtn, `${currentLecData.quiz.length} ${S.qUnit}`, SOLVE_ICON, 'duo-card-orange', `startSolving('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.solveBtn, `${currentLecData.quiz.length} ${S.qUnit}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
 }
 
 // ==========================================================================
@@ -355,49 +372,100 @@ function renderRevision() {
             </div>`;
     });
 
-    // Essay model answers at the bottom of the revision section
-    if (currentEssayLec.essay && currentEssayLec.essay.length > 0) {
-        let essayHTML = `<div class="rev-essay-block-title">${uiStrings[currentLang].essayBlockTitle}</div>`;
-        currentEssayLec.essay.forEach((item, index) => {
-            const primaryColor = colors[index % colors.length];
-            essayHTML += `
-                <div class="rev-section-card" style="border-color: ${primaryColor}; box-shadow: 0 4px 0 ${primaryColor};">
-                    <div class="rev-section-title" style="background: ${primaryColor};"><span class="essay-q-num">Q${index + 1}</span> ${item.q[currentLang]}</div>
-                    <div class="rev-section-body">
-                        <div class="rev-flip-card" style="border-color: ${primaryColor};" onclick="this.classList.toggle('open')">
-                            <div class="rev-flip-header" style="color: ${primaryColor};">
-                                <span class="rev-eye-label"><svg viewBox="0 0 24 24" class="rev-eye" aria-hidden="true"><path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5s5 2.24 5 5s-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3s3-1.34 3-3s-1.34-3-3-3z"/></svg>${uiStrings[currentLang].modelAnswer}</span>
-                                <span class="rev-flip-icon" style="background: ${primaryColor};">▾</span>
-                            </div>
-                            <div class="rev-flip-body">${formatText(item.a[currentLang])}</div>
-                        </div>
-                    </div>
-                </div>`;
-        });
-        board.innerHTML += essayHTML;
+}
+
+// ==========================================================================
+// Questions screen: three groups, each with its own flow
+// ==========================================================================
+function openQuestionsMenu(lecId, pushHistory = true) {
+    currentLecData = allLectures.find(l => l.id === lecId);
+    if (!currentLecData) return;
+    navigateToScreen('qmenu-screen', pushHistory);
+    renderQuestionsMenu();
+}
+
+function renderQuestionsMenu() {
+    if (!currentLecData) return;
+    const S = uiStrings[currentLang];
+    document.getElementById('qmenu-title').innerText = `${S.solveBtn} - ${currentLecData.title[currentLang]}`;
+    const grid = document.getElementById('qmenu-grid');
+    grid.innerHTML = '';
+    grid.appendChild(createModeCard(S.termQBt, `${currentLecData.termQuiz.length} ${S.qUnit}`, TERMS_ICON, 'duo-card-blue', `startTermQuiz('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.partQBt, `${currentLecData.quiz.length} ${S.qUnit}`, SOLVE_ICON, 'duo-card-green', `startPartQuiz('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.essayQBt, `${currentLecData.essay.length} ${S.qUnit}`, REV_ICON, 'duo-card-purple', `openEssay('${currentLecData.id}')`));
+}
+
+function startTermQuiz(lecId, pushHistory = true) {
+    currentLecData = allLectures.find(l => l.id === lecId);
+    if (!currentLecData) return;
+    runQuiz(currentLecData.termQuiz, pushHistory);
+}
+
+function startPartQuiz(lecId, pushHistory = true) {
+    currentLecData = allLectures.find(l => l.id === lecId);
+    if (!currentLecData) return;
+    runQuiz(currentLecData.quiz, pushHistory);
+}
+
+function runQuiz(questions, pushHistory = true) {
+    if (!questions || questions.length === 0) {
+        alert(uiStrings[currentLang].noQuestions);
+        return;
     }
+    quizSource = questions;
+    currentRound = 1;
+    activeQuestionSet = shuffleArray(quizSource);
+    prepareRound(activeQuestionSet);
+    navigateToScreen('quiz-screen', pushHistory);
+    updateSolvingUI();
+    loadQuestion();
+}
+
+function openEssay(lecId, pushHistory = true) {
+    currentLecData = allLectures.find(l => l.id === lecId);
+    if (!currentLecData) return;
+    navigateToScreen('essay-screen', pushHistory);
+    renderEssay();
+}
+
+function renderEssay() {
+    if (!currentLecData) return;
+    const S = uiStrings[currentLang];
+    document.getElementById('essay-title').innerText = `${S.essayQBt} - ${currentLecData.title[currentLang]}`;
+    const board = document.getElementById('essay-board');
+    board.innerHTML = '';
+    currentLecData.essay.forEach((item, index) => {
+        const color = CARD_COLORS[index % CARD_COLORS.length].replace('duo-card-', '');
+        const palette = { blue: '#1CB0F6', green: '#58CC02', orange: '#FF9600', purple: '#CE82FF' };
+        const c = palette[color] || '#1CB0F6';
+        const card = document.createElement('div');
+        card.className = 'rev-section-card';
+        card.style.borderColor = c;
+        card.style.boxShadow = `0 4px 0 ${c}`;
+        card.innerHTML = `
+            <div class="rev-section-title" style="background: ${c};"><span class="essay-q-num">Q${index + 1}</span> ${formatText(item.q[currentLang])}</div>
+            <div class="rev-section-body">
+                <div class="rev-flip-card" style="border-color: ${c};" onclick="this.classList.toggle('open')">
+                    <div class="rev-flip-header" style="color: ${c};">
+                        <span class="rev-eye-label"><svg viewBox="0 0 24 24" class="rev-eye" aria-hidden="true"><path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5s5 2.24 5 5s-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3s3-1.34 3-3s-1.34-3-3-3z"/></svg>${S.modelAnswer}</span>
+                        <span class="rev-flip-icon" style="background: ${c};">▾</span>
+                    </div>
+                    <div class="rev-flip-body">${formatText(item.a[currentLang])}</div>
+                </div>
+            </div>`;
+        board.appendChild(card);
+    });
 }
 
 // ==========================================================================
 // Solving screen: MCQ | Written Essay
 // ==========================================================================
 function startSolving(lecId, pushHistory = true) {
-    currentLecData = allLectures.find(l => l.id === lecId);
-    if (!currentLecData) return;
-    startMcqRound();
-    navigateToScreen('quiz-screen', pushHistory);
-    updateSolvingUI();
-    loadQuestion();
+    openQuestionsMenu(lecId, pushHistory);
 }
 
 function startMcqRound() {
-    if (!currentLecData.quiz || currentLecData.quiz.length === 0) {
-        alert(uiStrings[currentLang].noQuestions);
-        return;
-    }
-    currentRound = 1;
-    activeQuestionSet = shuffleArray(currentLecData.quiz);
-    prepareRound(activeQuestionSet);
+    runQuiz(currentLecData.quiz);
 }
 
 function updateSolvingUI() {

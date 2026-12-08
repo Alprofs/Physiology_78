@@ -7,7 +7,7 @@
     <title>Physiology 7 &amp; 8</title>
     <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Fredoka:wght@500;600;700&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
-    <link rel="stylesheet" href="style.css?v=11">
+    <link rel="stylesheet" href="style.css?v=12">
 </head>
 
 <body>
@@ -67,6 +67,28 @@
                     </table>
                 </div>
             </div>
+        </div>
+
+        <!-- Questions: three groups -->
+        <div id="qmenu-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" onclick="backToMenu()" title="Back">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <h2 class="gallery-title" id="qmenu-title">Questions</h2>
+            </header>
+            <div class="gallery-body"><main class="modes-grid" id="qmenu-grid"></main></div>
+        </div>
+
+        <!-- Written questions with model answers -->
+        <div id="essay-screen" class="screen">
+            <header class="quiz-topbar">
+                <button type="button" class="icon-round-btn exit-btn" onclick="openQuestionsMenu(currentLecData.id)" title="Back">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12z"/></svg>
+                </button>
+                <h2 class="gallery-title" id="essay-title">Written questions</h2>
+            </header>
+            <div class="gallery-body"><div id="essay-board" class="revision-board"></div></div>
         </div>
 
         <!-- Revision Screen (explanation) -->
@@ -149,10 +171,10 @@
     </script>
 
     <!-- Data files -->
-    <script src="data_lec7.js?v=11"></script>
-    <script src="data_lec8.js?v=11"></script>
+    <script src="data_lec7.js?v=12"></script>
+    <script src="data_lec8.js?v=12"></script>
 
-    <script src="main.js?v=11"></script>
+    <script src="main.js?v=12"></script>
 </body>
 
 </html>
