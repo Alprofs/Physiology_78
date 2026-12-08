@@ -1388,10 +1388,10 @@ allLectures.push({
      "Pneumonia"
     ],
     "ar": [
-     "Respiratory distress syndrome",
-     "Asthma",
-     "Cyanide poisoning",
-     "Pneumonia"
+     "متلازمة الضائقة التنفسية",
+     "الربو",
+     "التسمم بالسيانيد",
+     "الالتهاب الرئوي"
     ]
    },
    "correct": 0,
@@ -1613,10 +1613,10 @@ allLectures.push({
      "Histotoxic hypoxia"
     ],
     "ar": [
-     "Hypoxic hypoxia",
-     "Anemic hypoxia",
-     "Stagnant hypoxia",
-     "Histotoxic hypoxia"
+     "نقص تأكسج بسبب نقص O2",
+     "نقص تأكسج أنيمي",
+     "نقص تأكسج ركودي",
+     "نقص تأكسج سمي خلوي"
     ]
    },
    "correct": 0,
@@ -1638,10 +1638,10 @@ allLectures.push({
      "Histotoxic hypoxia"
     ],
     "ar": [
-     "Anemic hypoxia",
-     "Hypoxic hypoxia",
-     "Stagnant hypoxia",
-     "Histotoxic hypoxia"
+     "نقص تأكسج أنيمي",
+     "نقص تأكسج بسبب نقص O2",
+     "نقص تأكسج ركودي",
+     "نقص تأكسج سمي خلوي"
     ]
    },
    "correct": 0,
@@ -1663,10 +1663,10 @@ allLectures.push({
      "Histotoxic hypoxia"
     ],
     "ar": [
-     "Stagnant hypoxia",
-     "Anemic hypoxia",
-     "Hypoxic hypoxia",
-     "Histotoxic hypoxia"
+     "نقص تأكسج ركودي",
+     "نقص تأكسج أنيمي",
+     "نقص تأكسج بسبب نقص O2",
+     "نقص تأكسج سمي خلوي"
     ]
    },
    "correct": 0,
@@ -1688,10 +1688,10 @@ allLectures.push({
      "Hypoxic hypoxia"
     ],
     "ar": [
-     "Histotoxic hypoxia",
-     "Anemic hypoxia",
-     "Stagnant hypoxia",
-     "Hypoxic hypoxia"
+     "نقص تأكسج سمي خلوي",
+     "نقص تأكسج أنيمي",
+     "نقص تأكسج ركودي",
+     "نقص تأكسج بسبب نقص O2"
     ]
    },
    "correct": 0,

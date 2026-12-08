@@ -1393,10 +1393,10 @@ allLectures.push({
      "Vagal tone"
     ],
     "ar": [
-     "Idioventricular rhythm",
-     "Respiratory sinus arrhythmia",
-     "Bainbridge reflex",
-     "Vagal tone"
+     "إيقاع البطين الذاتي",
+     "عدم انتظام الجيوب التنفسي",
+     "منعكس بينبريدج",
+     "التوتر المبهمي"
     ]
    },
    "correct": 0,
@@ -1493,10 +1493,10 @@ allLectures.push({
      "SA node, AV bundle, AV node, bundle branches, internodal pathways, Purkinje fibers"
     ],
     "ar": [
-     "SA node, internodal pathways, AV node, AV bundle, bundle branches, Purkinje fibers",
-     "SA node, AV node, internodal pathways, Purkinje fibers, bundle branches, AV bundle",
-     "AV node, SA node, AV bundle, Purkinje fibers, bundle branches, internodal pathways",
-     "SA node, AV bundle, AV node, bundle branches, internodal pathways, Purkinje fibers"
+     "العقدة الجيبية، المسارات بين العقد، العقدة الأذينية البطينية، حزمة AV، فرعا الحزمة، ألياف بركنجي",
+     "العقدة الجيبية، العقدة الأذينية البطينية، المسارات بين العقد، ألياف بركنجي، فرعا الحزمة، حزمة AV",
+     "العقدة الأذينية البطينية، العقدة الجيبية، حزمة AV، ألياف بركنجي، فرعا الحزمة، المسارات بين العقد",
+     "العقدة الجيبية، حزمة AV، العقدة الأذينية البطينية، فرعا الحزمة، المسارات بين العقد، ألياف بركنجي"
     ]
    },
    "correct": 0,
@@ -1743,10 +1743,10 @@ allLectures.push({
      "Vagal escape"
     ],
     "ar": [
-     "Respiratory sinus arrhythmia",
-     "Bainbridge reflex",
-     "Marey's law",
-     "Vagal escape"
+     "عدم انتظام الجيوب التنفسي",
+     "منعكس بينبريدج",
+     "قانون ماريه",
+     "الهروب المبهمي"
     ]
    },
    "correct": 0,
@@ -1918,10 +1918,10 @@ allLectures.push({
      "Heart rate / stroke volume"
     ],
     "ar": [
-     "Stroke volume x heart rate",
-     "Stroke volume + heart rate",
-     "Blood pressure x resistance",
-     "Heart rate / stroke volume"
+     "حجم الضربة × معدل القلب",
+     "حجم الضربة + معدل القلب",
+     "ضغط الدم × المقاومة",
+     "معدل القلب ÷ حجم الضربة"
     ]
    },
    "correct": 0,
