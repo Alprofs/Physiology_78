@@ -56,6 +56,7 @@ const uiStrings = {
         backToMenu: "القائمة الرئيسية",
         noQuestions: "لا توجد أسئلة متاحة لهذه الوحدة بعد.",
         pathTitle: "مسار الشرح",
+        qUnitMany: "أسئلة",
         pathProgressPrefix: "خلصت",
         pathProgressMid: "من",
         startPartBtn: "ابدأ أسئلة الجزء",
@@ -111,10 +112,11 @@ const uiStrings = {
         backToMenu: "Back to Menu",
         noQuestions: "No questions available for this unit yet.",
         pathTitle: "Explanation path",
+        qUnitMany: "questions",
         pathProgressPrefix: "Cleared",
         pathProgressMid: "of",
         startPartBtn: "Start this part's questions",
-        lockedHint: "Clear the part before it first",
+        lockedHint: "Locked until the part before is cleared",
         doneBadge: "Cleared",
         partLabelPrefix: "Part",
         partLabelMid: "of",
@@ -473,8 +475,8 @@ function renderRevision() {
         const color = isDone ? '#58CC02' : (isOpen ? '#1CB0F6' : '#CFCFCF');
         const cls = isDone ? 'path-card done' : (isOpen ? 'path-card open' : 'path-card locked');
         const icon = isDone ? '\u2713' : (isOpen ? '\u25B6' : '\uD83D\uDD12');
-        const sub = isDone ? `${S.doneBadge} \u00b7 ${qn} ${S.qUnit}`
-            : (isOpen ? `${qn} ${S.qUnit}` : S.lockedHint);
+        const sub = isDone ? `${S.doneBadge} \u00b7 ${qn} ${S.qUnitMany}`
+            : (isOpen ? `${qn} ${S.qUnitMany}` : S.lockedHint);
         html += `
             <button type="button" class="${cls}" style="--pc: ${color};" ${isOpen ? `onclick="openPart(${idx})"` : 'disabled'}>
                 <span class="path-num" style="background: ${color};">${icon}</span>
@@ -515,7 +517,7 @@ function renderPart() {
             <div class="rev-section-body">${partBranchesHTML(node, color)}</div>
         </div>`;
     const qn = partQuestions(lec, currentPartIndex).length;
-    document.getElementById('part-start-btn').innerText = `${S.startPartBtn} (${qn} ${S.qUnit})`;
+    document.getElementById('part-start-btn').innerText = `${S.startPartBtn} (${qn} ${S.qUnitMany})`;
 }
 
 function startPartQuizGated() {
