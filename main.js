@@ -256,7 +256,7 @@ function renderHome() {
     allLectures.forEach((lec, i) => {
         grid.appendChild(createModeCard(
             lec.title[currentLang],
-            `${lec.terms.length} ${S.termsUnit} · ${lec.revision.length} ${S.partsUnit} · ${lec.quiz.length} ${S.qUnit}`,
+            `${lec.terms.length} ${S.termsUnit} · ${lec.revision.length} ${S.partsUnit} · ${lec.quiz.length} ${S.qUnitMany}`,
             REV_ICON,
             CARD_COLORS[i % CARD_COLORS.length],
             `openMenu('${lec.id}')`
@@ -304,7 +304,7 @@ function renderMenu() {
         ? `${S.pathProgressPrefix} ${pathState.passed.length} ${S.pathProgressMid} ${currentLecData.revision.length}`
         : `${currentLecData.revision.length} ${S.partsUnit}`;
     grid.appendChild(createModeCard(S.revBtn, revSub, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
-    grid.appendChild(createModeCard(S.solveBtn, `${currentLecData.quiz.length} ${S.qUnit}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.solveBtn, `${currentLecData.quiz.length} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
 }
 
 // ==========================================================================
@@ -546,9 +546,9 @@ function renderQuestionsMenu() {
     document.getElementById('qmenu-title').innerText = `${S.solveBtn} - ${currentLecData.title[currentLang]}`;
     const grid = document.getElementById('qmenu-grid');
     grid.innerHTML = '';
-    grid.appendChild(createModeCard(S.termQBt, `${currentLecData.termQuiz.length} ${S.qUnit}`, TERMS_ICON, 'duo-card-blue', `startTermQuiz('${currentLecData.id}')`));
-    grid.appendChild(createModeCard(S.partQBt, `${currentLecData.quiz.length} ${S.qUnit}`, SOLVE_ICON, 'duo-card-green', `startPartQuiz('${currentLecData.id}')`));
-    grid.appendChild(createModeCard(S.essayQBt, `${currentLecData.essay.length} ${S.qUnit}`, REV_ICON, 'duo-card-purple', `openEssay('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.termQBt, `${currentLecData.termQuiz.length} ${S.qUnitMany}`, TERMS_ICON, 'duo-card-blue', `startTermQuiz('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.partQBt, `${currentLecData.quiz.length} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-green', `startPartQuiz('${currentLecData.id}')`));
+    grid.appendChild(createModeCard(S.essayQBt, `${currentLecData.essay.length} ${S.qUnitMany}`, REV_ICON, 'duo-card-purple', `openEssay('${currentLecData.id}')`));
 }
 
 function startTermQuiz(lecId, pushHistory = true) {

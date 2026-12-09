@@ -929,6 +929,58 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "Which of the following is NOT one of the four steps of respiration?",
+    "ar": "أي مما يلي ليس من خطوات التنفس الأربع؟"
+   },
+   "opts": {
+    "en": [
+     "Regulation of body temperature",
+     "Pulmonary ventilation",
+     "Gas transport in blood and body fluids",
+     "Gas exchange between alveoli and blood"
+    ],
+    "ar": [
+     "تنظيم درجة حرارة الجسم",
+     "التهوية الرئوية",
+     "نقل الغازات في الدم وسوائل الجسم",
+     "تبادل الغازات بين الحويصلات والدم"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "The 4 steps: ventilation, gas exchange, gas transport, regulation.",
+    "ar": "الخطوات الأربع: التهوية، تبادل الغازات، نقل الغازات، التنظيم."
+   },
+   "part": 0
+  },
+  {
+   "q": {
+    "en": "External respiration is gas exchange between:",
+    "ar": "التنفس الخارجي (External respiration) هو تبادل الغازات بين:"
+   },
+   "opts": {
+    "en": [
+     "The atmosphere and the lung",
+     "The blood and the tissue cells",
+     "The cytoplasm and the mitochondria",
+     "The CSF and the brain"
+    ],
+    "ar": [
+     "الغلاف الجوي والرئة",
+     "الدم وخلايا الأنسجة",
+     "السيتوبلازم والميتوكوندريا",
+     "السائل النخاعي والمخ"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "External: atmosphere and lung. Internal: blood vessels and cells.",
+    "ar": "الخارجي: الجو والرئة، والداخلي: الأوعية والخلايا."
+   },
+   "part": 0
+  },
+  {
+   "q": {
     "en": "The **conducting zone** does NOT:",
     "ar": "**منطقة التوصيل** لا:"
    },
@@ -976,6 +1028,58 @@ allLectures.push({
    "hint": {
     "en": "Respiratory zone.",
     "ar": "منطقة التبادل."
+   },
+   "part": 1
+  },
+  {
+   "q": {
+    "en": "The respiratory system is composed of:",
+    "ar": "يتكوّن الجهاز التنفسي من:"
+   },
+   "opts": {
+    "en": [
+     "Lungs, chest wall and a respiratory center in the CNS",
+     "Lungs and heart only",
+     "Air passages only",
+     "Lungs and diaphragm only"
+    ],
+    "ar": [
+     "الرئتين وجدار الصدر والمركز التنفسي في الجهاز العصبي المركزي",
+     "الرئتين والقلب فقط",
+     "الممرات الهوائية فقط",
+     "الرئتين والحجاب الحاجز فقط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Lungs, chest wall (muscles and ribs) and a respiratory center in the CNS.",
+    "ar": "الرئتان وجدار الصدر والمركز التنفسي في الجهاز العصبي المركزي."
+   },
+   "part": 1
+  },
+  {
+   "q": {
+    "en": "The surface area of the alveolar membrane is about:",
+    "ar": "مساحة سطح الغشاء الحويصلي حوالي:"
+   },
+   "opts": {
+    "en": [
+     "70 square metres",
+     "7 square metres",
+     "1 square metre",
+     "300 square metres"
+    ],
+    "ar": [
+     "70 متر مربع",
+     "7 متر مربع",
+     "1 متر مربع",
+     "300 متر مربع"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "About 70 square metres, with 300 million alveolar sacs.",
+    "ar": "حوالي 70 متر مربع، مع 300 مليون حويصلة هوائية."
    },
    "part": 1
   },
@@ -1184,6 +1288,32 @@ allLectures.push({
    "hint": {
     "en": "Forced expiration is active.",
     "ar": "الزفير القسري هو النشط."
+   },
+   "part": 3
+  },
+  {
+   "q": {
+    "en": "During inspiration, the intrapleural pressure becomes:",
+    "ar": "أثناء الشهيق يصبح الضغط داخل الجنبة (Intrapleural):"
+   },
+   "opts": {
+    "en": [
+     "More negative (-7.5 cm H2O)",
+     "Less negative (-5 cm H2O)",
+     "Zero",
+     "Positive (+1 cm H2O)"
+    ],
+    "ar": [
+     "أكثر سلبية (-7.5 سم ماء)",
+     "أقل سلبية (-5 سم ماء)",
+     "صفر",
+     "موجب (+1 سم ماء)"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Inspiration: -7.5. Resting expiration: -5 cm H2O.",
+    "ar": "الشهيق: -7.5، والزفير: -5 سم ماء."
    },
    "part": 3
   },
@@ -1423,6 +1553,32 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "Surfactant formation starts:",
+    "ar": "يبدأ تكوين السيرفاكتانت:"
+   },
+   "opts": {
+    "en": [
+     "After 2 weeks of intrauterine life",
+     "At birth",
+     "After 2 months of intrauterine life",
+     "In the first week after birth"
+    ],
+    "ar": [
+     "بعد أسبوعين من الحياة الجنينية",
+     "عند الولادة",
+     "بعد شهرين من الحياة الجنينية",
+     "في الأسبوع الأول بعد الولادة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Formation starts after 2 weeks of intrauterine life.",
+    "ar": "التكوين يبدأ بعد أسبوعين من الحياة الجنينية."
+   },
+   "part": 5
+  },
+  {
+   "q": {
     "en": "The **inspiratory center** is the:",
     "ar": "**مركز الشهيق** هو:"
    },
@@ -1605,6 +1761,32 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "CO2 stimulates the central chemoreceptors because it:",
+    "ar": "ثاني أكسيد الكربون ينبّه المستقبلات الكيميائية المركزية لأنه:"
+   },
+   "opts": {
+    "en": [
+     "Crosses the blood-brain barrier and forms H+ in the CSF",
+     "Directly stimulates the peripheral chemoreceptors only",
+     "Cannot cross the blood-brain barrier",
+     "Reduces the H+ concentration in the CSF"
+    ],
+    "ar": [
+     "يعبر الحاجز الدموي المخي ويتحول إلى H+ في السائل النخاعي",
+     "ينبّه المستقبلات الطرفية فقط بشكل مباشر",
+     "لا يستطيع عبور الحاجز الدموي المخي",
+     "يقلل تركيز H+ في السائل النخاعي"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "CO2 crosses the barrier, becomes H2CO3, then H+ and HCO3-, and H+ stimulates them.",
+    "ar": "CO2 يعبر الحاجز ← H2CO3 ← H+ وHCO3-، والـH+ هو اللي ينبّه المستقبلات."
+   },
+   "part": 7
+  },
+  {
+   "q": {
     "en": "**Hypoxia** means O2 lack in the:",
     "ar": "**Hypoxia** تعني نقص O2 في:"
    },
@@ -1782,6 +1964,84 @@ allLectures.push({
    "hint": {
     "en": "It can be central or peripheral.",
     "ar": "قد تكون مركزية أو طرفية."
+   },
+   "part": 9
+  },
+  {
+   "q": {
+    "en": "Generalized cyanosis is also called:",
+    "ar": "الزرقة المعممة (Generalized) تسمى أيضاً:"
+   },
+   "opts": {
+    "en": [
+     "Central cyanosis",
+     "Peripheral cyanosis",
+     "Local cyanosis",
+     "Mixed cyanosis"
+    ],
+    "ar": [
+     "زرقة مركزية",
+     "زرقة طرفية",
+     "زرقة موضعية",
+     "زرقة مختلطة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Generalized means central, localized means peripheral.",
+    "ar": "المعممة مركزية، والموضعية طرفية."
+   },
+   "part": 9
+  },
+  {
+   "q": {
+    "en": "Localized cyanosis is also called:",
+    "ar": "الزرقة الموضعية (Localized) تسمى أيضاً:"
+   },
+   "opts": {
+    "en": [
+     "Peripheral cyanosis",
+     "Central cyanosis",
+     "Generalized cyanosis",
+     "Diffuse cyanosis"
+    ],
+    "ar": [
+     "زرقة طرفية",
+     "زرقة مركزية",
+     "زرقة معممة",
+     "زرقة منتشرة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Localized cyanosis is peripheral.",
+    "ar": "الموضعية هي الزرقة الطرفية."
+   },
+   "part": 9
+  },
+  {
+   "q": {
+    "en": "Which of the following is a cause of cyanosis?",
+    "ar": "أي مما يلي من أسباب الزرقة؟"
+   },
+   "opts": {
+    "en": [
+     "Airway obstruction (asphyxia)",
+     "Fever",
+     "Hyperventilation",
+     "Excess vitamin C"
+    ],
+    "ar": [
+     "انسداد مجرى الهواء (الاختناق)",
+     "الحمى",
+     "فرط التهوية",
+     "زيادة فيتامين C"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Causes include hypoxic and stagnant hypoxia, asphyxia and moderate cold.",
+    "ar": "الأسباب تشمل نقص الأكسجين والركود، والاختناق، والبرد المعتدل."
    },
    "part": 9
   }

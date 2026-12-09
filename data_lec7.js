@@ -1160,6 +1160,32 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "The heart works as a:",
+    "ar": "القلب يعمل كـ:"
+   },
+   "opts": {
+    "en": [
+     "Pump that keeps blood circulating",
+     "Reservoir that stores blood",
+     "Filter that removes waste products",
+     "Valve that prevents backflow"
+    ],
+    "ar": [
+     "مضخة تحافظ على دوران الدم",
+     "خزان يخزّن الدم",
+     "فلتر يزيل الفضلات",
+     "صمام يمنع رجوع الدم"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "The heart is a pump: it keeps blood circulating.",
+    "ar": "القلب مضخة بتخلي الدم يدور باستمرار."
+   },
+   "part": 0
+  },
+  {
+   "q": {
     "en": "The four properties of cardiac muscle are:",
     "ar": "خصائص عضلة القلب الأربع هي:"
    },
@@ -1207,6 +1233,58 @@ allLectures.push({
    "hint": {
     "en": "Myogenic, not nervous.",
     "ar": "منشأ عضلي وليس عصبيا."
+   },
+   "part": 1
+  },
+  {
+   "q": {
+    "en": "Cardiac excitability is the ability of cardiac muscle to:",
+    "ar": "الاستثارة (Excitability) في عضلة القلب هي قدرتها على:"
+   },
+   "opts": {
+    "en": [
+     "Respond to an adequate stimulus by an action potential followed by mechanical activity",
+     "Beat regularly and spontaneously without any stimulus",
+     "Conduct the impulse from one cell to the next",
+     "Contract without generating an action potential"
+    ],
+    "ar": [
+     "الاستجابة لمؤثر مناسب بجهد فعل يتبعه نشاط ميكانيكي",
+     "الانقباض المنتظم التلقائي بدون أي مؤثر",
+     "توصيل السيال من خلية إلى التي تليها",
+     "الانقباض بدون تكوين جهد فعل"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Excitability: adequate stimulus, then an action potential, then mechanical activity.",
+    "ar": "الاستثارة: مؤثر مناسب ← جهد فعل ← نشاط ميكانيكي."
+   },
+   "part": 1
+  },
+  {
+   "q": {
+    "en": "Systole of cardiac muscle begins:",
+    "ar": "الانقباض (Systole) في عضلة القلب يبدأ:"
+   },
+   "opts": {
+    "en": [
+     "After the action potential begins, and continues a few milliseconds after it ends",
+     "Before the action potential begins",
+     "Exactly at the end of the action potential",
+     "Only after repolarization is complete"
+    ],
+    "ar": [
+     "بعد بداية جهد الفعل، ويستمر عدة مللي ثانية بعد انتهائه",
+     "قبل بداية جهد الفعل",
+     "في نهاية جهد الفعل بالضبط",
+     "بعد اكتمال إعادة الاستقطاب فقط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Systole starts with the action potential and outlasts it by a few milliseconds.",
+    "ar": "الانقباض يبدأ مع جهد الفعل ويستمر بعده عدة مللي ثانية."
    },
    "part": 1
   },
@@ -1290,6 +1368,32 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "The rapid repolarization (phase 1) of the ventricular action potential is due to:",
+    "ar": "إعادة الاستقطاب السريع (المرحلة 1) في جهد فعل البطين سببه:"
+   },
+   "opts": {
+    "en": [
+     "Closure of fast Na+ channels with a brief K+ efflux",
+     "Opening of slow Ca2+-Na+ channels",
+     "Opening of fast Na+ channels",
+     "The Na+-K+ pump"
+    ],
+    "ar": [
+     "غلق قنوات الصوديوم السريعة مع خروج بوتاسيوم لفترة قصيرة",
+     "فتح قنوات الكالسيوم-صوديوم البطيئة",
+     "فتح قنوات الصوديوم السريعة",
+     "مضخة الصوديوم-بوتاسيوم"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Phase 1: fast Na+ channels close and K+ leaves the cell.",
+    "ar": "المرحلة 1: قنوات الصوديوم السريعة تُغلق والبوتاسيوم يخرج."
+   },
+   "part": 2
+  },
+  {
+   "q": {
     "en": "The **absolute refractory period** of cardiac muscle corresponds to phases:",
     "ar": "**الفترة المطلقة** في عضلة القلب تقابل المراحل:"
    },
@@ -1368,6 +1472,32 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "The absolute refractory period of cardiac muscle is longer than in skeletal muscle because of the:",
+    "ar": "الفترة الحرجة المطلقة في عضلة القلب أطول منها في العضلة الهيكلية بسبب:"
+   },
+   "opts": {
+    "en": [
+     "Plateau (phase 2)",
+     "Na+-K+ pump",
+     "Short duration of systole",
+     "Absence of Ca2+ channels"
+    ],
+    "ar": [
+     "الهضبة (المرحلة 2)",
+     "مضخة الصوديوم-بوتاسيوم",
+     "قصر مدة الانقباض",
+     "عدم وجود قنوات الكالسيوم"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "The plateau lengthens the absolute refractory period.",
+    "ar": "الهضبة هي اللي تطوّل الفترة الحرجة المطلقة."
+   },
+   "part": 3
+  },
+  {
+   "q": {
     "en": "The **pacemaker** of the human heart is:",
     "ar": "**ناظم الخطو** في قلب الإنسان هو:"
    },
@@ -1415,6 +1545,58 @@ allLectures.push({
    "hint": {
     "en": "This is vagal escape.",
     "ar": "وهذا هو الهروب من المبهم."
+   },
+   "part": 4
+  },
+  {
+   "q": {
+    "en": "The SA node is the pacemaker of the heart because it has:",
+    "ar": "العقدة الجيبية (SA node) هي ناظم الخطو لأنها:"
+   },
+   "opts": {
+    "en": [
+     "The fastest rhythm and spontaneous depolarization up to firing level",
+     "The largest number of nerve endings",
+     "The thickest wall in the heart",
+     "The slowest rate of spontaneous depolarization"
+    ],
+    "ar": [
+     "أسرع إيقاع ولديها استقطاب تلقائي حتى مستوى الإطلاق",
+     "أكبر عدد من النهايات العصبية",
+     "أسمك جدار في القلب",
+     "أبطأ معدل استقطاب تلقائي"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Fastest rhythm plus spontaneous depolarization to firing level.",
+    "ar": "أسرع إيقاع + استقطاب تلقائي حتى مستوى الإطلاق."
+   },
+   "part": 4
+  },
+  {
+   "q": {
+    "en": "The pacemaker of the heart is located in the:",
+    "ar": "ناظم الخطو في القلب يوجد في:"
+   },
+   "opts": {
+    "en": [
+     "Wall of the right atrium",
+     "Wall of the left atrium",
+     "Interventricular septum",
+     "Apex of the left ventricle"
+    ],
+    "ar": [
+     "جدار الأذين الأيمن",
+     "جدار الأذين الأيسر",
+     "الحاجز بين البطينين",
+     "قمة البطين الأيسر"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "SA node: right atrial wall.",
+    "ar": "العقدة الجيبية: جدار الأذين الأيمن."
    },
    "part": 4
   },
@@ -1680,6 +1862,58 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "The normal heart rate is about:",
+    "ar": "معدل ضربات القلب الطبيعي حوالي:"
+   },
+   "opts": {
+    "en": [
+     "70 beats/min (60 to 90)",
+     "50 beats/min (40 to 60)",
+     "100 beats/min (90 to 110)",
+     "120 beats/min (110 to 130)"
+    ],
+    "ar": [
+     "70 ضربة/دقيقة (60 إلى 90)",
+     "50 ضربة/دقيقة (40 إلى 60)",
+     "100 ضربة/دقيقة (90 إلى 110)",
+     "120 ضربة/دقيقة (110 إلى 130)"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Normal is about 70 beats/min (60 to 90).",
+    "ar": "الطبيعي حوالي 70 ضربة/دقيقة (60 إلى 90)."
+   },
+   "part": 7
+  },
+  {
+   "q": {
+    "en": "Tachycardia means a heart rate above:",
+    "ar": "تسارع القلب (Tachycardia) يعني معدل ضربات أعلى من:"
+   },
+   "opts": {
+    "en": [
+     "100 beats/min",
+     "60 beats/min",
+     "90 beats/min",
+     "120 beats/min"
+    ],
+    "ar": [
+     "100 ضربة/دقيقة",
+     "60 ضربة/دقيقة",
+     "90 ضربة/دقيقة",
+     "120 ضربة/دقيقة"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Tachycardia is above 100, bradycardia is below 60.",
+    "ar": "التسارع فوق 100، والتباطؤ تحت 60."
+   },
+   "part": 7
+  },
+  {
+   "q": {
     "en": "The **vasoconstrictor area** of the vasomotor center is located in the:",
     "ar": "**منطقة التضييق** في المركز الحركي الوعائي توجد في:"
    },
@@ -1753,6 +1987,32 @@ allLectures.push({
    "hint": {
     "en": "Both carry baroreceptor and chemoreceptor information.",
     "ar": "كلاهما ينقل معلومات المستقبلات."
+   },
+   "part": 8
+  },
+  {
+   "q": {
+    "en": "The vasomotor center is located in the:",
+    "ar": "المركز الحركي الوعائي يوجد في:"
+   },
+   "opts": {
+    "en": [
+     "Medulla oblongata and pons",
+     "Hypothalamus",
+     "Spinal cord",
+     "Cerebral cortex"
+    ],
+    "ar": [
+     "النخاع المستطيل والجسر",
+     "تحت المهاد",
+     "الحبل الشوكي",
+     "القشرة المخية"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Vasomotor center: medulla oblongata and pons.",
+    "ar": "المركز الحركي الوعائي: النخاع المستطيل والجسر."
    },
    "part": 8
   },
@@ -1940,6 +2200,58 @@ allLectures.push({
   },
   {
    "q": {
+    "en": "Catecholamines increase the heart rate by:",
+    "ar": "الكاتيكولامينات تزيد معدل ضربات القلب عن طريق:"
+   },
+   "opts": {
+    "en": [
+     "A direct action on the SA node",
+     "Blocking the vagus nerve",
+     "Decreasing Ca2+ entry into the SA node",
+     "Stimulating the vasodilator area"
+    ],
+    "ar": [
+     "تأثير مباشر على العقدة الجيبية",
+     "غلق العصب المبهم",
+     "تقليل دخول الكالسيوم إلى العقدة الجيبية",
+     "تنشيط منطقة توسّع الأوعية"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Catecholamines act directly on the SA node.",
+    "ar": "الكاتيكولامينات تؤثر مباشرة على العقدة الجيبية."
+   },
+   "part": 10
+  },
+  {
+   "q": {
+    "en": "Thyroxine affects the heart rate by:",
+    "ar": "الثيروكسين يؤثر على معدل ضربات القلب بأنه:"
+   },
+   "opts": {
+    "en": [
+     "Increasing it",
+     "Decreasing it",
+     "Having no effect on it",
+     "Increasing it only during sleep"
+    ],
+    "ar": [
+     "يزيده",
+     "يقلله",
+     "لا تأثير له",
+     "يزيده أثناء النوم فقط"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Thyroxine increases the heart rate.",
+    "ar": "الثيروكسين يزيد معدل ضربات القلب."
+   },
+   "part": 10
+  },
+  {
+   "q": {
     "en": "**Cardiac output** equals:",
     "ar": "**النتاج القلبي** يساوي:"
    },
@@ -2013,6 +2325,32 @@ allLectures.push({
    "hint": {
     "en": "It rises to 90/60 in the first weeks, then to 120/80 in adults.",
     "ar": "يرتفع إلى 90/60 في الأسابيع الأولى ثم 120/80 للبالغ."
+   },
+   "part": 11
+  },
+  {
+   "q": {
+    "en": "Arterial blood pressure is lowest at about:",
+    "ar": "ضغط الدم الشرياني يكون أقل ما يمكن حوالي:"
+   },
+   "opts": {
+    "en": [
+     "4 AM",
+     "4 PM",
+     "10 AM",
+     "Midnight"
+    ],
+    "ar": [
+     "4 صباحاً",
+     "4 مساءً",
+     "10 صباحاً",
+     "منتصف الليل"
+    ]
+   },
+   "correct": 0,
+   "hint": {
+    "en": "Circadian: lowest about 4 AM, highest about 4 PM.",
+    "ar": "اليومي: أقل حوالي 4 صباحاً وأعلى حوالي 4 مساءً."
    },
    "part": 11
   },
