@@ -490,7 +490,7 @@ function renderRevision() {
 
     board.innerHTML = html;
     const openCard = board.querySelector('.path-card.open');
-    if (openCard) openCard.scrollIntoView({ block: 'center' });
+    if (openCard) openCard.scrollIntoView({ block: 'nearest' });
 }
 
 function openPart(idx, pushHistory = true) {
