@@ -35,6 +35,9 @@ const uiStrings = {
         termQBt: "أسئلة المصطلحات",
         partQBt: "أسئلة الأجزاء",
         essayQBt: "الأسئلة المقالية",
+        sheetQBt: "أسئلة شيت الدكتورة",
+        sheetMatchBt: "تطابق شيت الدكتورة",
+        sheetAnswerKey: "الإجابة",
         essayBlockTitle: "إجابات الأسئلة المقالية",
         modelAnswer: "الإجابة النموذجية",
         tapReveal: "اضغط لإظهار الإجابة",
@@ -91,6 +94,9 @@ const uiStrings = {
         termQBt: "Term questions",
         partQBt: "Part questions",
         essayQBt: "Written questions",
+        sheetQBt: "Sheet questions",
+        sheetMatchBt: "Sheet matching",
+        sheetAnswerKey: "Answers",
         essayBlockTitle: "Written Essay - Model Answers",
         modelAnswer: "Model Answer",
         tapReveal: "Tap to reveal",
@@ -304,7 +310,8 @@ function renderMenu() {
         ? `${S.pathProgressPrefix} ${pathState.passed.length} ${S.pathProgressMid} ${currentLecData.revision.length}`
         : `${currentLecData.revision.length} ${S.partsUnit}`;
     grid.appendChild(createModeCard(S.revBtn, revSub, REV_ICON, 'duo-card-green', `openRevision('${currentLecData.id}')`));
-    grid.appendChild(createModeCard(S.solveBtn, `${currentLecData.quiz.length} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
+    const totalQs = currentLecData.quiz.length + (currentLecData.sheetQuiz ? currentLecData.sheetQuiz.length : 0);
+    grid.appendChild(createModeCard(S.solveBtn, `${totalQs} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `openQuestionsMenu('${currentLecData.id}')`));
 }
 
 // ==========================================================================
@@ -549,6 +556,59 @@ function renderQuestionsMenu() {
     grid.appendChild(createModeCard(S.termQBt, `${currentLecData.termQuiz.length} ${S.qUnitMany}`, TERMS_ICON, 'duo-card-blue', `startTermQuiz('${currentLecData.id}')`));
     grid.appendChild(createModeCard(S.partQBt, `${currentLecData.quiz.length} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-green', `startPartQuiz('${currentLecData.id}')`));
     grid.appendChild(createModeCard(S.essayQBt, `${currentLecData.essay.length} ${S.qUnitMany}`, REV_ICON, 'duo-card-purple', `openEssay('${currentLecData.id}')`));
+    if (currentLecData.sheetQuiz && currentLecData.sheetQuiz.length) {
+        grid.appendChild(createModeCard(S.sheetQBt, `${currentLecData.sheetQuiz.length} ${S.qUnitMany}`, SOLVE_ICON, 'duo-card-orange', `startSheetQuiz('${currentLecData.id}')`));
+    }
+    if (currentLecData.sheetMatch && currentLecData.sheetMatch.length) {
+        grid.appendChild(createModeCard(S.sheetMatchBt, `${currentLecData.sheetMatch.length} ${S.qUnitMany}`, REV_ICON, 'duo-card-blue', `openSheetMatch('${currentLecData.id}')`));
+    }
+}
+
+function startSheetQuiz(lecId, pushHistory = true) {
+    currentLecData = allLectures.find(l => l.id === lecId);
+    if (!currentLecData || !currentLecData.sheetQuiz) return;
+    runQuiz(currentLecData.sheetQuiz, pushHistory);
+}
+
+function openSheetMatch(lecId, pushHistory = true) {
+    currentLecData = allLectures.find(l => l.id === lecId);
+    if (!currentLecData || !currentLecData.sheetMatch) return;
+    navigateToScreen('essay-screen', pushHistory);
+    renderSheetMatch();
+}
+
+function renderSheetMatch() {
+    if (!currentLecData) return;
+    const S = uiStrings[currentLang];
+    document.getElementById('essay-title').innerText = `${S.sheetMatchBt} - ${currentLecData.title[currentLang]}`;
+    const board = document.getElementById('essay-board');
+    board.innerHTML = '';
+    const palette = ['#1CB0F6', '#58CC02', '#FF9600', '#CE82FF'];
+    currentLecData.sheetMatch.forEach((g, index) => {
+        const c = palette[index % palette.length];
+        const card = document.createElement('div');
+        card.className = 'rev-section-card';
+        card.style.borderColor = c;
+        card.style.boxShadow = `0 4px 0 ${c}`;
+        const colA = g.colA.map((t, i) => `<li><b>${i + 1}.</b> ${formatText(t)}</li>`).join('');
+        const colB = g.colB.map((t, i) => `<li><b>${String.fromCharCode(65 + i)}.</b> ${formatText(t)}</li>`).join('');
+        card.innerHTML = `
+            <div class="rev-section-title" style="background: ${c};">${formatText(g.title[currentLang])}</div>
+            <div class="rev-section-body">
+                <div class="match-columns">
+                    <ul class="match-list">${colA}</ul>
+                    <ul class="match-list">${colB}</ul>
+                </div>
+                <div class="rev-flip-card" style="border-color: ${c};" onclick="this.classList.toggle('open')">
+                    <div class="rev-flip-header" style="color: ${c};">
+                        <span class="rev-eye-label"><svg viewBox="0 0 24 24" class="rev-eye" aria-hidden="true"><path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5s5 2.24 5 5s-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3s3-1.34 3-3s-1.34-3-3-3z"/></svg>${S.sheetAnswerKey}</span>
+                        <span class="rev-flip-icon" style="background: ${c};">▾</span>
+                    </div>
+                    <div class="rev-flip-body">${g.answer}</div>
+                </div>
+            </div>`;
+        board.appendChild(card);
+    });
 }
 
 function startTermQuiz(lecId, pushHistory = true) {
