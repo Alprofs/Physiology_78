@@ -263,7 +263,7 @@ function renderHome() {
     allLectures.forEach((lec, i) => {
         grid.appendChild(createModeCard(
             lec.title[currentLang],
-            `${lec.terms.length} ${S.termsUnit} · ${lec.revision.length} ${S.partsUnit} · ${lec.quiz.length} ${S.qUnitMany}`,
+            `${lec.terms.length} ${S.termsUnit} · ${lec.revision.length} ${S.partsUnit} · ${lec.quiz.length + (lec.sheetQuiz ? lec.sheetQuiz.length : 0)} ${S.qUnitMany}`,
             REV_ICON,
             CARD_COLORS[i % CARD_COLORS.length],
             `openMenu('${lec.id}')`
