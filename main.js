@@ -5,6 +5,7 @@
 let currentLang = 'en';
 let currentLecData = null;
 let currentEssayLec = null;
+let essayView = 'essay';
 
 let activeQuestionSet = [];
 let currentRoundQuestions = [];
@@ -178,7 +179,7 @@ function toggleLanguage() {
     } else if (activeId === 'qmenu-screen') {
         renderQuestionsMenu();
     } else if (activeId === 'essay-screen') {
-        renderEssay();
+        if (essayView === 'sheetMatch') { renderSheetMatch(); } else { renderEssay(); }
     } else if (activeId === 'revision-screen') {
         renderRevision();
     } else if (activeId === 'part-screen') {
@@ -573,6 +574,7 @@ function startSheetQuiz(lecId, pushHistory = true) {
 function openSheetMatch(lecId, pushHistory = true) {
     currentLecData = allLectures.find(l => l.id === lecId);
     if (!currentLecData || !currentLecData.sheetMatch) return;
+    essayView = 'sheetMatch';
     navigateToScreen('essay-screen', pushHistory);
     renderSheetMatch();
 }
@@ -641,6 +643,7 @@ function runQuiz(questions, pushHistory = true, gated = false) {
 function openEssay(lecId, pushHistory = true) {
     currentLecData = allLectures.find(l => l.id === lecId);
     if (!currentLecData) return;
+    essayView = 'essay';
     navigateToScreen('essay-screen', pushHistory);
     renderEssay();
 }
