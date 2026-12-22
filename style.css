@@ -1491,6 +1491,8 @@ body {
 
 html[dir="rtl"] .match-list li {
     font-family: 'Almarai', 'Poppins', sans-serif;
+    direction: ltr;
+    text-align: left;
 }
 
 @media (max-width: 640px) {
