@@ -28,7 +28,7 @@
 
 * {
     box-sizing: border-box;
-    font-family: 'Poppins', 'Fredoka', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Poppins', 'Cairo', 'Fredoka', -apple-system, BlinkMacSystemFont, sans-serif;
     -webkit-tap-highlight-color: transparent;
     margin: 0;
     padding: 0;
@@ -194,11 +194,11 @@ body {
    Author Camouflage (Stealth Tone-on-Tone Effect)
    ========================================================================== */
 #home-footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: 10px 0 14px 0;
+    position: static;
+    margin: auto -20px 0 -20px;
+    width: calc(100% + 40px);
+    flex-shrink: 0;
+    padding: 10px 0 calc(14px + env(safe-area-inset-bottom)) 0;
     background-color: var(--bg-page);
     border-top: 2px solid #EAEAEA;
     text-align: center;
@@ -1067,10 +1067,35 @@ body {
     text-align: start;
 }
 
-/* Arabic font coverage */
-[dir="rtl"] body, [dir="rtl"] body *, [dir="rtl"] button, [dir="rtl"] input {
-    font-family: 'Almarai', 'Poppins', sans-serif;
+/* Arabic font coverage: Cairo is the Arabic family used on his other sites */
+:root { --ar-font: 'Cairo', 'Almarai', 'Segoe UI', Tahoma, sans-serif; }
+
+[dir="rtl"] body, [dir="rtl"] body *, [dir="rtl"] button, [dir="rtl"] input,
+[dir="rtl"] select, [dir="rtl"] textarea {
+    font-family: var(--ar-font);
 }
+
+/* Arabic needs more room than the Latin sizes it inherits */
+[dir="rtl"] .rev-node-content,
+[dir="rtl"] .rev-flip-body,
+[dir="rtl"] .rev-step-text,
+[dir="rtl"] .rev-compare-body,
+[dir="rtl"] .essay-model-answer,
+[dir="rtl"] .hint-body,
+[dir="rtl"] .option-btn,
+[dir="rtl"] .question-text,
+[dir="rtl"] .term-ar {
+    font-size: 15.5px;
+    line-height: 1.85;
+}
+
+/* Letter-spacing breaks Arabic joining, so drop it in Arabic */
+[dir="rtl"] .brand-title,
+[dir="rtl"] .sheet-pill,
+[dir="rtl"] .unit-header,
+[dir="rtl"] .round-badge,
+[dir="rtl"] .counter-badge,
+[dir="rtl"] .gallery-title { letter-spacing: 0; }
 
 /* RTL: flip card arrow direction */
 [dir="rtl"] .svg-arrow { transform: scaleX(-1); }
@@ -1196,12 +1221,13 @@ body {
 .term-en { font-size: 14px; font-weight: 800; color: var(--text-dark); }
 
 .term-ar {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
     color: var(--duo-blue-dark);
-    font-family: 'Almarai', 'Poppins', sans-serif;
+    font-family: 'Cairo', 'Almarai', 'Segoe UI', Tahoma, sans-serif;
     direction: rtl;
     text-align: start;
+    line-height: 1.75;
 }
 
 /* ==========================================================================
@@ -1328,6 +1354,9 @@ html {
     height: 100%;
     overscroll-behavior: none;
 }
+@supports not (height: 100dvh) {
+    body { height: -webkit-fill-available; }
+}
 body {
     width: 100%;
     height: 100vh;
@@ -1349,7 +1378,7 @@ body {
 
 /* Home: room for the floating language pill */
 #home-screen {
-    padding-bottom: calc(130px + env(safe-area-inset-bottom));
+    padding-bottom: 0;
     -webkit-overflow-scrolling: touch;
     overscroll-behavior-y: contain;
 }
@@ -1366,7 +1395,7 @@ body {
     scroll-padding-bottom: 18px;
 }
 .gallery-body {
-    padding: 14px 14px calc(30px + env(safe-area-inset-bottom));
+    padding: 14px 14px calc(64px + env(safe-area-inset-bottom));
 }
 .quiz-scroll-body {
     padding: 10px 20px calc(30px + env(safe-area-inset-bottom)) !important;
@@ -1392,7 +1421,9 @@ body {
     overflow: hidden;
 }
 
-/* Sideways-scrolling lines inside the cards must not swallow the vertical swipe */
+/* Sideways-scrolling lines: keep the horizontal containment, but let the
+   browser handle vertical swipes too (touch-action: pan-x blocked the page
+   from scrolling whenever the finger started on a line of text) */
 .rev-section-title,
 .rev-node-title,
 .rev-node-content,
@@ -1404,7 +1435,7 @@ body {
 .rev-chips,
 .rev-compare,
 .rev-flip-header > span:first-child {
-    touch-action: pan-x;
+    touch-action: auto;
     overscroll-behavior-x: contain;
 }
 
