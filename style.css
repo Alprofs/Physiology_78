@@ -1398,7 +1398,7 @@ body {
     padding: 14px 14px calc(64px + env(safe-area-inset-bottom));
 }
 .quiz-scroll-body {
-    padding: 10px 20px calc(30px + env(safe-area-inset-bottom)) !important;
+    padding: 10px 20px calc(64px + env(safe-area-inset-bottom)) !important;
 }
 
 /* Footers sit below the content instead of covering it */
@@ -1437,6 +1437,15 @@ body {
 .rev-flip-header > span:first-child {
     touch-action: auto;
     overscroll-behavior-x: contain;
+}
+
+/* Screens with no bottom bar: the last line must clear the floating language pill */
+#menu-screen .gallery-body,
+#qmenu-screen .gallery-body,
+#terms-screen .gallery-body,
+#revision-screen .gallery-body,
+#essay-screen .gallery-body {
+    padding-bottom: calc(150px + env(safe-area-inset-bottom));
 }
 
 /* Language pill: above the footer, small enough to stay off the text */
