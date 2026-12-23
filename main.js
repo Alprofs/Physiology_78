@@ -592,8 +592,8 @@ function renderSheetMatch() {
         card.className = 'rev-section-card';
         card.style.borderColor = c;
         card.style.boxShadow = `0 4px 0 ${c}`;
-        const colA = g.colA.map((t, i) => `<li><b>${i + 1}.</b> ${formatText(t)}</li>`).join('');
-        const colB = g.colB.map((t, i) => `<li><b>${String.fromCharCode(65 + i)}.</b> ${formatText(t)}</li>`).join('');
+        const colA = g.colA[currentLang].map((t, i) => `<li><b>${i + 1}.</b> ${formatText(t)}</li>`).join('');
+        const colB = g.colB[currentLang].map((t, i) => `<li><b>${String.fromCharCode(65 + i)}.</b> ${formatText(t)}</li>`).join('');
         card.innerHTML = `
             <div class="rev-section-title" style="background: ${c};">${formatText(g.title[currentLang])}</div>
             <div class="rev-section-body">
